@@ -32,8 +32,8 @@ python latex_boxplots.py
 # Output: latex_boxplots/slides
 cd ..
 
-python latex_anova_table.py
-# Output: latex_tables
+python latex_factor_summary_table.py
+# Output: latex_tables/factor_summary.tex
 
 python examples.py
 # Output: examples (LaTeX format)
