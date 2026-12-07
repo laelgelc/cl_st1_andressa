@@ -23,7 +23,12 @@ VALID_TAG_PREFIXES = ("NN", "NP", "VB", "JJ")
 STOPWORDS = {
     "be",
     "have",
-    "do"
+    "do",
+    "bc",
+    "cant",
+    "dont",
+    "im",
+    "ive",
 }
 
 def load_lemma_frequencies(base_dir):
