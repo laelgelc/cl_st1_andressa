@@ -1,0 +1,34 @@
+\begin{figure}[H]
+\centering
+\hspace*{-.25in}
+\begin{tikzpicture}
+\begin{axis}[
+  boxplot/draw direction=y,
+  enlarge x limits=0.01,
+  every boxplot/.style={draw=black, fill=blue!25},
+  ylabel={Dim. 1 Score},
+  ylabel style={font=\scriptsize},
+  height=0.45\textheight, width=\textwidth,
+  yticklabel style={font=\footnotesize},
+  x tick label style={rotate=60, anchor=east, font=\scriptsize},
+  x=7.5,
+  xtick={1,...,1},
+  xticklabels={
+human
+},
+]
+\addplot[red, densely dashed] coordinates {(0.5,0) (1.5,0)};
+\addplot+[only marks, mark=*, mark options={fill=black, mark size=.8pt}] coordinates {(1,54) (1,54) (1,54) (1,54) (1,55) (1,55) (1,55) (1,56) (1,56) (1,57) (1,58) (1,59) (1,59) (1,63) (1,68)};
+\addplot+[solid, draw=black, fill=blue!25, boxplot prepared={
+  lower whisker=0,
+  lower quartile=8.0,
+  median=15.0,
+  upper quartile=26.0,
+  upper whisker=53
+}] coordinates {};
+\addplot[only marks, mark=*, draw=red, fill=red, mark size=1.2pt] coordinates {(1,17.887057172921782)};
+\end{axis}
+\end{tikzpicture}
+\caption{Human factor-score distribution for Dimension 1}
+\label{fig:means_f1_human}
+\end{figure}
