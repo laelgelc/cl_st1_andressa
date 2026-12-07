@@ -1,0 +1,12 @@
+Text ID: t000267
+Group: human
+Model: human
+File:   corpus/05_human/t1152_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+I don't drink, I don't smoke and I don't do pot.
+
+I don't have a car and I am tired of visiting Mary's Club in Downtown Portland.
+
+So, what are your opinions?  Currently, I am recovering from surgery at my house in North Portland.

@@ -1,0 +1,8 @@
+Text ID: t001180
+Group: human
+Model: human
+File:   corpus/05_human/t1982_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+it is the quite version of hell watching normies living it up when you are rotting in a glass prison is torture that god has sent you

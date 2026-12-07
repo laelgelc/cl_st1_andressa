@@ -1,0 +1,8 @@
+Text ID: t001496
+Group: human
+Model: human
+File:   corpus/05_human/t226_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+18+ discussion if you want. Im a average joe into amy fem types.

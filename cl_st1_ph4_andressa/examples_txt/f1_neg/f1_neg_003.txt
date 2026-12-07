@@ -1,0 +1,10 @@
+Text ID: t000098
+Group: human
+Model: human
+File:   corpus/05_human/t098_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+is anyone else here lonely but too awkward to talk to anyone?
+
+[View Poll](https://www.reddit.com/poll/hpuc1r)

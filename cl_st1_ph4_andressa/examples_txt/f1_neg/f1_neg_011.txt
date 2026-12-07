@@ -1,0 +1,8 @@
+Text ID: t000850
+Group: human
+Model: human
+File:   corpus/05_human/t1682_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+I am too tired .. my body is not supporting me ... My legs are not supporting me ... I wanna sleep and sleep and sleep... I m tired of living in fear ... 

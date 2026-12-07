@@ -1,0 +1,12 @@
+Text ID: t001526
+Group: human
+Model: human
+File:   corpus/05_human/t2297_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+Please don’t leave me here 
+
+Please don’t leave me here 
+
+Please don’t leave me here 

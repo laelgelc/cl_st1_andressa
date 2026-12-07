@@ -1,0 +1,8 @@
+Text ID: t000237
+Group: human
+Model: human
+File:   corpus/05_human/t1125_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+I’m just here alone in this cruel world loveless and heartbroken 💔 

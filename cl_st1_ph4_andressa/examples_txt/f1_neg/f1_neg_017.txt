@@ -1,0 +1,10 @@
+Text ID: t001320
+Group: human
+Model: human
+File:   corpus/05_human/t210_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+Im a nerdy gamer who works for a company that manufactures spaghetti sauce.
+
+Inferiority complex, ACTIVATE!

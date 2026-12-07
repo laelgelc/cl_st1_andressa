@@ -1,0 +1,8 @@
+Text ID: t001176
+Group: human
+Model: human
+File:   corpus/05_human/t1979_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+Is anyone online I can talk about mental health, i have bpd and loneliness 

@@ -1,0 +1,10 @@
+Text ID: t000712
+Group: human
+Model: human
+File:   corpus/05_human/t1557_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+bro i dont wanna be here we live just to die?
+
+Whats THE POINT IN LIVING IN THE FIRST PLACE!?!??!?!?!?!?!??!?!??!?!?!?!

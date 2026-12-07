@@ -1,0 +1,8 @@
+Text ID: t001165
+Group: human
+Model: human
+File:   corpus/05_human/t1969_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+It’s all hitting me now. There’s so little hope out there. I’m just so tired.

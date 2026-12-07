@@ -1,0 +1,8 @@
+Text ID: t000233
+Group: human
+Model: human
+File:   corpus/05_human/t1121_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+Pain and suffering are always inevitable for a large intelligence and a deep heart
