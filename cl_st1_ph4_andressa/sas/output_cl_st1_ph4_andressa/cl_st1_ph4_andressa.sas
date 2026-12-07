@@ -638,6 +638,19 @@ PROC EXPORT
   REPLACE;
 RUN;
 
+/* Human-only factor score distributions, after excluding all-zero texts.
+   Factor numbers and scores from independently derived phase 3 and phase 4
+   solutions are not directly comparable; compare loadings and score both
+   corpora on fixed dimensions. */
+proc means data=scores n nmiss mean std min p25 median p75 max stackodsoutput;
+  var &factorvars;
+  ods output Summary=factor_summary;
+run;
+
+proc export data=work.factor_summary dbms=tab
+  outfile="&whereisit/&myfolder/factor_summary.tsv" replace;
+run;
+
 /**** ZIP UP THE FILES INTO zip/<this folder>.zip ****/
 /* list all files in your directory */
 
