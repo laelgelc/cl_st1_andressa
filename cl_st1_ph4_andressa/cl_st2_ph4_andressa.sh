@@ -1,12 +1,12 @@
+set -e
+
 python keylemmas.py \
-    --input corpus/07_tagged \
-    --output corpus/08_keylemmas \
-    --cutoff 3
+    --input corpus/07_tagged/human \
+    --output ../cl_st1_ph3_andressa/corpus/08_keylemmas
 
 python select_kws_stratified.py \
-    --ceiling 250 \
-    --human-weight 2 \
-    --max-total 1200
+    --input ../cl_st1_ph3_andressa/corpus/08_keylemmas/human.txt \
+    --max-total 575
 # Output: corpus/09_kw_selected
 
 
