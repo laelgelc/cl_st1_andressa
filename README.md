@@ -137,3 +137,11 @@ Compile a cleaned subcorpus of **human-authored Reddit posts** from Phase 1 subm
 ## Phase 3 — LMDA analysis, reporting, and interpretation
 
 Phase 3 builds the study’s **Lexical Multi-Dimensional Analysis (LMDA)** results from the final Phase 2 corpus. It generates human and LLM text variants, tags the texts, selects keywords, and exports frequency/count matrices for **factor analysis in SAS**. The SAS output (factor scores, loadings, and group means) is then used to produce publication-ready artefacts (LaTeX boxplots/tables and example excerpts) and to assemble **interpretation prompt files** (one per factor pole) that are sent to an LLM for qualitative labeling and interpretation. Outputs are written under `sas/`, `latex_*`, `examples/`, `examples_txt/`, and `interpretation/{input,output}`.
+
+## Phase 4 — Human-only LMDA
+
+Phase 4 investigates lexical variation within the human-authored Reddit posts, complementing the combined human–AI analysis in Phase 3. It selects the 575 most frequent filtered human lemmas rather than between-subcorpus keywords, builds a binary presence matrix, and fits a four-factor solution in SAS. Since there is only one group, factor-score summaries replace group ANOVAs.
+
+The [pipeline](cl_st1_ph4_andressa/cl_st2_ph4_andressa.sh) documents the commands to run from `cl_st1_ph4_andressa/`. SAS processing is a separate manual step: run [the SAS program](cl_st1_ph4_andressa/sas/cl_st1_ph4_andressa.sas) after preparing its inputs and make its exports available under `sas/output_cl_st1_ph4_andressa/` before running the downstream commands. The pipeline clears the `columns/` and `columns_clean/` directories when rebuilding the matrix. The final interpretation-generation step requires OpenAI API credentials.
+
+Outputs include factor loading lists in `factors/`, descriptive score statistics in `sas/output_cl_st1_ph4_andressa/factor_summary.tsv`, LaTeX tables and boxplots, examples, and interpretation prompts. See the [human-only LMDA report](docs/ph4_only_human_lmda.md) for the findings and recommended follow-up. Phase 3 and Phase 4 used different vocabularies and factor counts; independently fitted factor numbers, signs and raw scores are not directly comparable.
