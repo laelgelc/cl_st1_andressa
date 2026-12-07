@@ -1,16 +1,10 @@
 #!/usr/bin/env python3
 """
-Generate example text extracts based on highest factor scores by group.
-For each factor:
-    - positive pole: groups ranked by descending mean
-    - negative pole: groups ranked by ascending mean
-    - take top group → 20 examples
-    - all other groups → 10 examples each
-    - skip any file where the factor score == 0
+Generate human example text extracts from the nonzero score extremes.
+For each factor and pole, select up to 20 available texts.
 
 Requires SAS output:
-    sas/output_cl_st1_ph3_andressa/means_group_f<n>.tsv
-    sas/output_cl_st1_ph3_andressa/cl_st1_ph3_andressa_scores_only.tsv
+    sas/output_cl_st1_ph4_andressa/cl_st1_ph4_andressa_scores_only.tsv
 
 Requires:
     factors/f<n>_pos.txt
@@ -25,7 +19,6 @@ Requires:
 import pandas as pd
 import re
 from pathlib import Path
-from tqdm import tqdm
 import unicodedata
 
 # =============================================================================
@@ -34,21 +27,13 @@ import unicodedata
 BASE             = Path("corpus/07_tagged")
 FACTOR_FOLDER    = Path("factors")
 EXAMPLES_DIR     = Path("examples")
-EXAMPLES_DIR.mkdir(exist_ok=True)
-
-SCORES_FILE      = Path("sas/output_cl_st1_ph3_andressa/cl_st1_ph3_andressa_scores_only.tsv")
-MEANS_PATTERN    = "sas/output_cl_st1_ph3_andressa/means_group_f{dim}.tsv"
+SCORES_FILE      = Path("sas/output_cl_st1_ph4_andressa/cl_st1_ph4_andressa_scores_only.tsv")
 
 FILE_IDS_PATH    = Path("file_ids.txt")
 
 # =============================================================================
 # LOAD FILE-ID → FILENAME MAP
 # =============================================================================
-id_map = {}
-with open(FILE_IDS_PATH, encoding="utf-8") as f:
-    for line in f:
-        file_id, fname = line.strip().split(maxsplit=1)
-        id_map[file_id] = fname
 
 # =============================================================================
 # STOP WORDS THAT MUST NOT BE BOLD
@@ -58,19 +43,6 @@ STOPLIST = {"edith", "doorbell", "michael", "recorded", "attempt", "request"}
 # =============================================================================
 # LOAD SCORES
 # =============================================================================
-scores_df = pd.read_csv(SCORES_FILE, sep="\t")
-
-# Ensure columns exist
-scores_df["group"]  = scores_df["group"].str.strip()
-scores_df["source"] = scores_df["source"].str.strip()
-scores_df["model"]  = scores_df["model"].str.strip()
-
-# =============================================================================
-# FIND FACTOR COUNT
-# =============================================================================
-factor_cols = [c for c in scores_df.columns if c.startswith("fac")]
-num_factors = len(factor_cols)
-print(f"Detected {num_factors} factors.\n")
 
 # =============================================================================
 # PARSE PRIMARY LEMMAS
@@ -154,7 +126,7 @@ def annotate_text(text_path: Path, primary_lemmas: set):
 # =============================================================================
 # LOCATE TEXT FILE BASED ON GROUP
 # =============================================================================
-def locate_text(row):
+def locate_text(row, id_map):
     rel = id_map.get(row["filename"])
     if not rel:
         return None
@@ -165,20 +137,32 @@ def locate_text(row):
         return p
 
     # fallback: old behavior if mapping is only a filename
-    return BASE / row["group"] / rel
+    return BASE / "human" / rel
 
 # =============================================================================
 # SELECT EXAMPLES
 # =============================================================================
+id_map = {}
+with open(FILE_IDS_PATH, encoding="utf-8") as f:
+    for line in f:
+        file_id, fname = line.strip().split(maxsplit=1)
+        id_map[file_id] = fname
+
+scores_df = pd.read_csv(SCORES_FILE, sep="\t")
+if scores_df.empty or "source" not in scores_df or not scores_df["source"].astype(str).str.strip().str.lower().eq("human").all():
+    raise ValueError("Scores must contain only human texts")
+factor_nums = sorted(int(m.group(1)) for c in scores_df.columns
+                     if (m := re.fullmatch(r"fac([1-9]\d*)", c)))
+if not factor_nums:
+    raise ValueError("No factor scores found")
+for fac_num in factor_nums:
+    scores_df[f"fac{fac_num}"] = pd.to_numeric(scores_df[f"fac{fac_num}"], errors="raise")
+EXAMPLES_DIR.mkdir(exist_ok=True, parents=True)
+generated = {}
 missing_files = set()
 
-for fac_num in range(1, num_factors + 1):
+for fac_num in factor_nums:
     col = f"fac{fac_num}"
-
-    means_file = Path(MEANS_PATTERN.format(dim=fac_num))
-    means_df = pd.read_csv(means_file, sep="\t")
-
-    group_means = dict(zip(means_df["group"], means_df[f"Mean fac{fac_num}"]))
 
     # =========================================================================
     # TWO POLES: POSITIVE (descending) AND NEGATIVE (ascending)
@@ -186,38 +170,32 @@ for fac_num in range(1, num_factors + 1):
     for pole, ascending in (("pos", False), ("neg", True)):
 
         label = f"f{fac_num}_{pole}"
-        print(f"→ {label}: selecting by group means (col={col}, ascending={ascending})")
-
-        # Rank groups
-        ranked_groups = sorted(group_means.keys(),
-                               key=lambda g: group_means[g],
-                               reverse=not ascending)
-
-        top_group = ranked_groups[0]
-        other_groups = ranked_groups[1:]
+        print(f"→ {label}: selecting human score extremes")
+        top_group = "human"
 
         # Load primary lemmas for this pole
         primary_lemmas = load_primary_lemmas(FACTOR_FOLDER / f"{label}.txt")
 
         # Sort entire DF by factor polarity
-        sorted_df = scores_df.sort_values(by=col, ascending=ascending)
+        sorted_df = scores_df.dropna(subset=[col]).sort_values(
+            by=[col, "filename"], ascending=[ascending, True])
 
         out_dir = EXAMPLES_DIR / label
         out_dir.mkdir(parents=True, exist_ok=True)
+        generated[label] = []
 
         ex_id = 1
 
         # ---------------------------------------
         # TOP GROUP — 20 EXAMPLES
         # ---------------------------------------
-        tg_df = sorted_df[sorted_df["group"] == top_group]
-        for _, row in tg_df.iterrows():
+        for _, row in sorted_df.iterrows():
             if row[col] == 0:
                 continue
             if ex_id > 20:
                 break
 
-            tpath = locate_text(row)
+            tpath = locate_text(row, id_map)
             if not tpath or not tpath.exists():
                 missing_files.add(row["filename"])
                 continue
@@ -237,6 +215,7 @@ for fac_num in range(1, num_factors + 1):
             env_label = f"ex:{label}_{ex_id:03d}"
 
             out_file = out_dir / f"{label}_{ex_id:03d}.tex"
+            generated[label].append(out_file)
 
             with open(out_file, "w", encoding="utf-8") as f:
                 f.write(r"\begin{textsample}{" + env_title + r"}  \label{" + env_label + "}\n")
@@ -247,49 +226,6 @@ for fac_num in range(1, num_factors + 1):
 
             ex_id += 1
 
-        # ---------------------------------------
-        # OTHER GROUPS — 10 EACH
-        # ---------------------------------------
-        for grp in other_groups:
-            grp_df = sorted_df[sorted_df["group"] == grp]
-
-            count = 0
-            for _, row in grp_df.iterrows():
-                if row[col] == 0:
-                    continue
-                if count >= 10:
-                    break
-
-                tpath = locate_text(row)
-                if not tpath or not tpath.exists():
-                    missing_files.add(row["filename"])
-                    continue
-
-                paras, matched = annotate_text(tpath, primary_lemmas)
-
-                raw_fname = id_map.get(row["filename"], row["filename"])
-                latex_fname = raw_fname.replace("_", r"\_")
-
-                # LaTeX-escaped group name
-                group_latex = grp.replace("_", r"\_")
-
-                env_title = (
-                    f"{pole.upper()} Dim {fac_num} – {group_latex} – "
-                    f"Score {row[col]:.2f} – {latex_fname}"
-                )
-                env_label = f"ex:{label}_{ex_id:03d}"
-
-                out_file = out_dir / f"{label}_{ex_id:03d}.tex"
-
-                with open(out_file, "w", encoding="utf-8") as f:
-                    f.write(r"\begin{textsample}{" + env_title + r"}  \label{" + env_label + "}\n")
-                    f.write("\n".join(paras))
-                    f.write("\n" * 2)
-                    f.write("% matched lemmas: " + ", ".join(sorted(matched)) + "\n")
-                    f.write(r"\end{textsample}" + "\n")
-
-                count += 1
-                ex_id += 1
 
         print(f"  ✓ Wrote {ex_id-1} examples for {label}\n")
 
@@ -318,12 +254,12 @@ with open(master, "w", encoding="utf-8") as out:
     out.write(r"\maketitle" + "\n\n")
     out.write(r"\tableofcontents" + "\n\n")
 
-    for fac_num in range(1, num_factors + 1):
+    for fac_num in factor_nums:
         for pole in ("pos", "neg"):
             label = f"f{fac_num}_{pole}"
             out.write(r"\section{" + f"{pole.upper()} Dim {fac_num}" + "}\n\n")
 
-            for tex in sorted((EXAMPLES_DIR / label).glob("*.tex")):
+            for tex in generated[label]:
                 out.write(r"\input{" + str(tex.resolve()) + "}\n")
 
     out.write("\n" + r"\end{document}" + "\n")
