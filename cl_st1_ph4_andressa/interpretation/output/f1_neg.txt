@@ -1,0 +1,16 @@
+**Provisional label for f1 (neg): “Online communities and the search for connection.”** The loadings suggest this reading, but the supplied excerpts do not validate it: all ten have a score of **+1**, and none contains a listed negative-loading word.
+
+### Score distribution and excerpt evidence
+
+The 2,851 human scores have no missing values and range from **0 to 68** (mean **17.89**, SD **12.53**; quartiles **8, 15, 26**). The selected excerpts are therefore near the lower end of the reported distribution, but a low score is not the same as a negative score. On the reported scale, there are no strictly negative scores. Unless the scores have been transformed or recoded in a way not documented here, the excerpts cannot be treated as negative-pole examples.
+
+Several excerpts do show bids for interaction: one asks whether anyone else is lonely but too awkward to talk, another invites conversation about *Breath of the Wild*, and another imagines being “lonely and unsocial a little closer.” Others express heartbreak or existential distress without making a comparable bid. These are observations about the selected texts, not evidence for this pole. Even the Reddit poll link does not supply a match for any of the eleven loading words.
+
+### Loading-based interpretation and possible labels
+
+The clearest lexical cluster concerns **online social spaces and participation**. *Discord* has the strongest loading (−.67), and its grouping with *sub* (−.44) and *member* (−.42) makes a platform-and-community reading plausible. *Search* (−.44) suggests looking for something, potentially people or groups in this corpus; *curious* (−.36) and *toxic* (−.34) could reflect interest in or evaluation of social spaces. Without relevant excerpts, however, neither the object of *search* nor the target of *toxic* is established. *AI* (−.39) adds a possible technology-related strand, but does not by itself establish AI companionship. The remaining items—*god*, *bore*, *holiday*, and *ok*—do not clearly form a second coherent theme.
+
+- **“Online communities and the search for connection”** captures the platform and participation vocabulary while making a plausible, but unconfirmed, inference about what posters seek.
+- **“Online platforms and community participation”** is the more conservative label: it stays close to *discord*, *sub*, and *member* without assuming that posters are seeking companionship or evaluating their experiences.
+
+The second label is preferable if the interpretation must remain strictly within the observed evidence. The first is a useful hypothesis to test against sign-verified excerpts containing the loading words.

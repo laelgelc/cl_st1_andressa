@@ -1,0 +1,21 @@
+## Factor f3 (negative pole): **Social participation and the limits of belonging**
+
+This pole encodes a discourse about what people do to connect, what makes connection possible, and why social contact does not always become reciprocal or lasting. Joining activities, attending events, and using social skills are recurring ways of seeking connection. The excerpts also ask what those efforts can realistically achieve when others do not reciprocate, when inclusion remains superficial, or when the kind of connection a person wants is still missing.
+
+### Score context
+
+Across the 2,851 human texts, with no missing scores, f3 has a mean of 0.256 and a standard deviation of 1.374. The first quartile and median are both 0, the third quartile is 1, and scores range from −8 to +12. The negative excerpts therefore come from a tail well below the center of the distribution. All ten supplied scores are genuinely negative (−8 to −5); none needs to be excluded on sign grounds. These excerpts illustrate the extreme, not the prevalence of its discourses, and the factor number, sign, and raw scores are specific to this human-corpus fit.
+
+### What the loadings and excerpts show
+
+- **Participation as a route to connection.** The strongest loading, *activity* (−.71), clusters with *skill* and *socialize* (both −.58), as well as *event*, *join*, and *include*. In excerpt 001, joining activities and events enables the writer to socialize and be included without becoming anyone’s closest friend. In 009, the writer cites clubs, events, and good social skills as evidence of substantial effort, then asks whether to keep trying or learn to *cope*. In 005, *activity*, *event*, and *join* appear in a proposed app meant to lower the risk of initiating plans. Together, these uses show participation as something writers pursue, evaluate, and sometimes try to make easier—not as a guaranteed remedy.
+
+- **The quality and reciprocity of connection.** *Value* (−.61), *lack* (−.51), *community* (−.47), and *reject* (−.40) support a reading that goes beyond how often people socialize. Excerpt 002 links a *lack* of *community* to questions of shared *values*, compromise, and mutual risk, even within an account where a close marriage is present. In 008, workplace *events* provide contact but little reciprocity, and the writer explicitly names the qualities they *value*. In 006, *include* and *level* mark a similar distinction between being left out of activities and having relationships that remain superficial even when contact exists.
+
+- **Coping and the social organization of belonging.** *Cope* (−.52), *improve* (−.41), and *focus* (−.41) point to efforts to manage loneliness or change the conditions that sustain it. Excerpt 007 uses *activity* and *skill* for enjoyable pursuits and DBT practice that do not replace romantic companionship. Excerpts 004 and 010 connect *male* loneliness to the availability of support networks and to social judgments about who is lonely and why. The moderation notice in 003 is a distinct case: its visible uses of *sub*, *general*, *allow*, *activity*, and *society* organize what may be discussed and where. It supports an online community-boundary strand, rather than the personal narrative of unsuccessful socializing.
+
+### Possible labels for this pole
+
+1. **Social participation and the limits of belonging** — the best overall fit: it captures the strongest participation vocabulary while accounting for the repeated gap between joining in and forming meaningful ties.
+2. **Seeking reciprocal connection through activities and communities** — foregrounds the concrete settings and practices through which writers pursue connection, though it fits the moderation notice less directly.
+3. **Coping with unmet connection amid social effort** — emphasizes the question many excerpts pose about how to respond when effort does not yield the desired relationship, but gives less prominence to community norms and boundaries.

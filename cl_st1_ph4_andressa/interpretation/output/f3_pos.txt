@@ -1,0 +1,21 @@
+## Factor f3, positive pole: The felt weight of going unnoticed
+
+This pole frames loneliness as **the felt absence of responsive care in everyday life**. Writers make that absence tangible through dark or quiet rooms, disrupted sleep and waking, tears, and bodily heaviness. What they miss is often concrete: someone who is glad to see them, remembers what they said, or checks in without being asked. That absence can be felt while living alone, after separation from a partner, or in the presence of family and friends.
+
+### Score distribution and sign check
+
+Across 2,851 human posts with no missing scores, f3 has a mean of 0.26 and an SD of 1.37. The first quartile and median are both 0, and the third quartile is 1, so the centre of the distribution is close to zero. The observed range is −8 to +12. All ten supplied excerpts score between **+6 and +12** and therefore provide evidence for the requested positive pole. They illustrate its high-scoring end rather than representing the corpus as a whole. These scores and the positive sign refer only to the human-fitted factor, not to any independently fitted phase.
+
+### How the loadings and excerpts support the interpretation
+
+- **Loneliness is staged in familiar places and routines.** The strongest loadings include *light* (.82), *dark* (.77), *wake* (.67), and *silence* (.64), supported by *apartment* (.58), *sleep* (.47), *bed* (.40), and *morning* (.40). In the +12 post, *light* names the absent partner, while *dark* and *silence* describe the changed home; to *wake* is to register his absence again. In the +10 post, the lights are literally off, and the writer uses *scroll* and *phone* to hear human voices in a silent room. The same lexical cluster thus gives loneliness both a physical setting and a figurative language.
+- **Distress is felt in the body but is not always visible to others.** *Eye* (.68), *smile* (.62), *chest* (.61), *weight* (.60), *tear* (.46), and *heavy* (.42) give the pole a bodily and expressive texture. In the +10 post, criticism feels like a *weight* pressing on the *chest*; in the +6 post about friends’ shallow responses, the writer both wakes and sleeps *heavy*. Yet visibility is not the same as recognition: the +7 writer who feels *invisible* in rooms *full* of people goes along with the *joke*, while the +7 poetic excerpt presents staying *quiet* as a way to avoid exposing distress that also makes it easier to be ignored.
+- **The desired connection is expressed through small signs of being noticed.** In the +8 post, *imagine*, *eye*, *smile*, and *face* help stage a homecoming in which someone is happy to see the writer. In the +6 AI check-in post, *morning*, *bed*, *sleep*, and *constant* occur in an account where routine follow-up from software makes the lack of comparable human attention more apparent. These examples help explain why the pole is broader than literal solitude. They also caution against giving any one high-loading word a fixed interpretation: *front* (.70), for instance, helps describe a family’s public performance of care in the +7 post, but that specific scenario does not define the pole.
+
+### Possible labels for this pole
+
+- **The felt weight of going unnoticed** — the best overall fit: it captures both embodied distress and the recurring wish to be remembered, welcomed, or checked on.
+- **Embodied loneliness in everyday routines** — foregrounds the sensory and bodily loadings and the repeated settings of rooms, beds, and mornings. It is more lexically transparent, but less explicit about the kind of care writers miss.
+- **Longing for everyday signs of care** — foregrounds the relational pattern shared by otherwise different situations. It captures the imagined welcome and the wish for unsolicited contact, but gives less weight to silence, darkness, and bodily heaviness.
+
+“Going unnoticed” is a recurring framing, not a claim that every writer is ignored or that quiet is uniformly painful. In the partner-separation post, care is not in doubt; it is the partner’s presence that is missing. And the +7 post about feeling invisible in a crowd partly reclaims *quiet* as a space for self-acceptance. Both still fit a pole concerned with how the presence or absence of recognition is felt in ordinary life.

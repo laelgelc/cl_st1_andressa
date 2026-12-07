@@ -1,0 +1,19 @@
+## Factor f2 (negative pole): **Longing for connection and struggling to manage its absence**
+
+This pole encodes a discourse in which loneliness is understood not simply as being alone, but as **wanting a kind of connection that feels unavailable, difficult to sustain, or difficult to ask for**. Posters account for that gap through bereavement, barriers to intimacy, prolonged withdrawal, and dissatisfaction with other areas of life. They also reflect on what they can control, what they feel entitled to need, and whether they want advice or simply to be heard.
+
+**Score context and sign check.** Across the 2,851 human posts, with no missing scores, f2 has a mean of 0.233 and an SD of 1.522. Both the 25th percentile and median are 0, and the 75th percentile is 1; the full range is −9 to +15. The selected excerpts score from −9 to −4, so all ten are genuinely negative and lie well below the centre of the human distribution. They illustrate the pole at its lower extreme, not the prevalence of these discourses in the corpus. The interpretation applies to this independently fitted human factor only.
+
+### Discourses encoded at this pole
+
+- **Emotional disconnection as an unmet need.** The high loadings for *isolation* (−.68) and *happiness* (−.66), alongside *emotion*, *emotional*, *crave*, *emptiness*, and *pain*, give the pole a strong affective and relational basis. In excerpt 002, bereavement is narrated as *emptiness* and *emotional* detachment; in 009, *isolation* accompanies a *craving* for community and difficulty *forming* friendships. Excerpt 010 brings the same pattern into a few lines: years of *isolation* make interaction difficult even as the writer still craves it. The desired connection is not necessarily romantic: 007 describes a *strong* need for nonsexual closeness, while 003 describes not feeling heard even when *surrounded* by people.
+
+- **Managing loneliness, and questioning whether one may ask for closeness.** *Escape* (−.57), *control* (−.56), and *deserve* (−.55), together with *survive*, *fix*, *express*, and *explain*, point to attempts to manage, articulate, or judge the need for connection. In 002, loneliness is something the writer cannot *control* or *escape*, yet the post ends with a wish to “*fix* me.” In 005 and 007, *deserve* marks a different concern: both writers question whether seeking closeness would impose on someone else. The excerpts also distinguish being heard from being fixed: 008 values a sounding board that listens without trying to *fix* the writer, while 003 frames a companion the writer *built* as a response to the need to be heard. These uses do not all express the same stance toward coping; they show writers negotiating what kind of response they want.
+
+- **Taking stock of work and personal life.** *Career* (−.68) and *personal* (−.61) are among the strongest loadings, but the excerpts do not support a single story in which work causes loneliness. In 001, pursuing success comes at a *personal* cost to *happiness* and connection; in 004, unemployment compounds *isolation*; in 006, a stable *career* and a life the writer is proud to have *built* do not meet a *strong emotional* need for companionship. Work matters here because it is one of the domains writers use to make sense of what is missing, even when other parts of life are going well.
+
+### Possible labels
+
+- **Longing for connection and struggling to manage its absence** — the best overall fit: it captures both the unmet relational need and the recurring language of control, coping, and expression.
+- **Making sense of emotional isolation** — foregrounds the reflective work of explaining loneliness through loss, life circumstances, and difficulties connecting.
+- **Unmet closeness and the difficulty of asking for it** — highlights *crave*, *deserve*, and *express*, especially in posts about holding back or seeking a listener, but is narrower than the preferred label.

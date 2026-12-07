@@ -1,0 +1,24 @@
+## f1 positive pole: **Taking stock of social ties in everyday life**
+
+This pole encodes a discourse of **relational self-reflection**: writers trace how friendships, partnerships, family ties, and other forms of companionship have changed, assess what those ties offer or fail to offer, and consider what they can do next. Loneliness becomes intelligible through a sequence of events and ordinary routines: who used to be there, who reaches out now, and what it feels like to come home or go through a day without them.
+
+### Score distribution and sign check
+
+The human factor has 2,851 scores with no missing values. Scores range from 0 to 68, with a mean of 17.89, an SD of 12.53, and a median of 15 (middle 50%: 8–26). The ten excerpts score 55–68, roughly three to four standard deviations above the mean. **All ten scores are positive**, so none needs to be excluded on sign grounds. These selected upper-tail cases illustrate how the pole is realized; they do not establish how common each discourse is across the corpus. The interpretation applies to the independently fitted human factor, without assuming comparability with phase 3.
+
+### What the loadings and excerpts encode together
+
+| Discourse | Evidence from the loadings | Realization in the high-scoring excerpts |
+|---|---|---|
+| **Tracing connection and loss over time** | *time* (.57), *year* (.53), and *life* (.51) combine with *start* (.49), *end* (.44), *month* (.44), *lose* (.40), and *past* (.40). | In 001, the writer uses *year*, *month*, *end*, and *lose* to trace how two central ties disappeared within months. In 009, *time*, *month*, *year*, *move*, and *lose* support a projected account of separation from a close household. In 010, *month*, *lose*, and *miss* structure an account of bereavement. The pole thus includes both experienced and anticipated loss. |
+| **Assessing reciprocity and the quality of ties** | *people* (.55), *friend* (.48), *close* (.43), *group* (.42), *relationship* (.39), and *connection* (.33) combine with words for contact and effort such as *try* (.52), *reach* (.39), *call* (.38), and *text* (.30). | In 001, *reach*, *call*, and *text* make silence after the writer stops initiating contact evidence of nonreciprocity. In 004, *try*, *meet*, *reach*, and *show* track efforts to make plans and who actually turns up. In 005, *close*, *help*, *call*, *text*, and *real* help distinguish exam-season friendliness from lasting friendship. |
+| **Interpreting one’s own role and options** | *know* (.54), *feel* (.50), *think* (.50), *want* (.47), and *realize* (.39), alongside *make* (.54), *try* (.52), *change* (.36), and *chance* (.35), support reflection as well as accounts of action. | In 002, *think*, *feel*, *try*, *change*, and *want* connect perceived setbacks and self-improvement to a desire for companionship. In 006, *think*, *chance*, *learn*, and *step* frame missed opportunities and possible next steps. In 007, *like*, *alone*, *try*, *chance*, and *understand* help the writer ask whether solitude is a preference or a response to rejection. In 008, *own*, *part*, *try*, *talk*, and *understand* support an acknowledgment of personal responsibility and a request to be heard. |
+| **Locating absence in ordinary routines** | The high loadings for *go* (.57) and *walk* (.51), together with *school* (.42), *home* (.41), *sit* (.39), and *day* (.38), give the pole an everyday, situated quality. | In 003, *go*, *school*, *sit*, *eat*, *home*, and *alone* turn isolation into a daily itinerary. In 010, *walk*, *home*, *small*, and *moment* locate grief in mundane activities. In 009, *home*, *house*, and *laugh* show what companionship currently provides and why its future absence matters. |
+
+The strongest loadings are mostly broad words, not explicit labels for loneliness: *alone* loads at .31 and *connection* at .33. Their meaning at this pole comes from how they combine with time, action, and reflection vocabulary in the excerpts. A label such as “intense loneliness” would therefore miss the discourse pattern and would fit poorly with 009, where strong companionship is still present. The common thread is **taking stock of social ties and what their presence, absence, or fragility means for everyday life**, not a uniform emotional state or a single cause.
+
+### Possible labels for this pole
+
+- **Taking stock of social ties in everyday life** — the best overall fit: it captures reflection, change over time, and the routines through which writers experience connection or its absence.
+- **Life narratives of connection, loss, and social effort** — foregrounds the temporal and action vocabulary, including efforts to maintain or rebuild ties and to live with their loss.
+- **Reflective accounts of fragile companionship** — foregrounds reciprocity, uncertainty, and anticipated separation, though it gives less prominence to everyday settings and active efforts to connect.
