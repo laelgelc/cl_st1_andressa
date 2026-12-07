@@ -638,6 +638,201 @@ PROC EXPORT
   REPLACE;
 RUN;
 
+/* ANOVAS */
+
+ODS EXCLUDE NONE;
+ods html file="&whereisit/&myfolder/glm_meta.html";
+%macro create(howmany);
+%do i=1 %to &howmany;
+OPTIONS VALIDVARNAME=ANY;
+ods graphics off;
+
+ods output OverallANOVA=overall_source_f&i ;
+ods output FitStatistics=params_source_f&i ;
+ods output ModelANOVA=anova_source_f&i ;
+ods output Means=means_source_f&i ;
+
+proc GLM data=scores;
+	title GLM for dataset = &project source fac&i ;
+	class source ;
+	model fac&i = source ;
+	means source ;
+	run;
+	quit;
+ods output close;
+
+ods output OverallANOVA=overall_model_f&i ;
+ods output FitStatistics=params_model_f&i ;
+ods output ModelANOVA=anova_model_f&i ;
+ods output Means=means_model_f&i ;
+
+proc glm data=scores;
+    title GLM for dataset = &project model fac&i ;
+    class source model;
+    model fac&i = model; /* includes main effects and interaction */
+    means model ;
+	run;
+	quit;
+ods output close;
+
+ods output OverallANOVA=overall_prompt_f&i ;
+ods output FitStatistics=params_prompt_f&i ;
+ods output ModelANOVA=anova_prompt_f&i ;
+ods output Means=means_prompt_f&i ;
+
+proc GLM data=scores;
+	title GLM for dataset = &project prompt fac&i ;
+	class prompt ;
+	model fac&i = prompt ;
+	means prompt ;
+	run;
+	quit;
+ods output close;
+
+ods output OverallANOVA=overall_group_f&i ;
+ods output FitStatistics=params_group_f&i ;
+ods output ModelANOVA=anova_group_f&i ;
+ods output Means=means_group_f&i ;
+
+proc GLM data=scores_grouped;
+    title GLM for dataset = &project group fac&i ;
+    class group;
+    model fac&i = group;
+    means group;
+run;
+quit;
+ods output close;
+
+ods graphics on;
+%end;
+%mend create;
+%create( &extractfactors ) /* number of factors extracted */
+ods html close;
+quit;
+
+/* EXPORT ANOVAS */
+
+ODS EXCLUDE NONE;
+%macro create(howmany);
+%do i=1 %to &howmany;
+
+PROC EXPORT
+  DATA= WORK.overall_source_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/overall_source_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.params_source_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/params_source_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.anova_source_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/anova_source_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.means_source_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/means_source_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.overall_model_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/overall_model_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.params_model_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/params_model_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.anova_model_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/anova_model_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.means_model_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/means_model_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.overall_prompt_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/overall_prompt_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.params_prompt_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/params_prompt_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.anova_prompt_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/anova_prompt_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.means_prompt_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/means_prompt_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.overall_group_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/overall_group_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.params_group_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/params_group_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.anova_group_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/anova_group_f&i..tsv"
+  REPLACE;
+RUN;
+
+PROC EXPORT
+  DATA= WORK.means_group_f&i
+  DBMS=TAB
+  OUTFILE="&whereisit/&myfolder/means_group_f&i..tsv"
+  REPLACE;
+RUN;
+
+%end;
+%mend create;
+%create( &extractfactors ) /* number of factors extracted */
+quit;
+
 /**** ZIP UP THE FILES INTO zip/<this folder>.zip ****/
 /* list all files in your directory */
 
