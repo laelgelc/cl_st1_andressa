@@ -6,8 +6,8 @@ from pathlib import Path
 # ------------------------------------------------------------
 # Paths
 # ------------------------------------------------------------
-SAS_BASE = Path("sas/output_cl_st1_ph3_andressa")
-SCORES_FILE = SAS_BASE / "cl_st1_ph3_andressa_scores.tsv"
+SAS_BASE = Path("sas/output_cl_st1_ph4_andressa")
+SCORES_FILE = SAS_BASE / "cl_st1_ph4_andressa_scores.tsv"
 WORD_LABELS_FILE = SAS_BASE / "word_labels_format.sas"
 VARID_DIR = Path("factors/var_id")
 
@@ -20,6 +20,8 @@ OUTFILE.parent.mkdir(exist_ok=True, parents=True)
 # Load SAS factor scores
 # ------------------------------------------------------------
 scores = pd.read_csv(SCORES_FILE, sep="\t")
+if scores.empty or "source" not in scores or not scores["source"].astype(str).str.strip().str.lower().eq("human").all():
+    raise ValueError("Scores must contain only human texts")
 
 # Detect number of factors dynamically (fac1, fac2, ...)
 fac_cols = sorted(
@@ -69,7 +71,7 @@ def load_var_ids(path: Path):
 varlist_pos = {}
 varlist_neg = {}
 
-for f in range(1, num_factors + 1):
+for f in (int(col[3:]) for col in fac_cols):
     posfile = VARID_DIR / f"f{f}_pos_var_id.txt"
     negfile = VARID_DIR / f"f{f}_neg_var_id.txt"
 
@@ -100,7 +102,7 @@ with open(OUTFILE, "w", encoding="utf-8") as out:
         out.write(f"text ID: {fid}\n")
         out.write(f"filename: {fname}\n\n")
 
-        for f in range(1, num_factors + 1):
+        for f in (int(col[3:]) for col in fac_cols):
 
             score = row[f"fac{f}"]
             out.write(f"f{f} score: {score}\n")
