@@ -1,5 +1,3 @@
-set -e
-
 python keylemmas.py \
     --input corpus/07_tagged/human \
     --output corpus/08_keylemmas
