@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-import os
 from pathlib import Path
 
 # === Configuration ===
@@ -23,13 +22,13 @@ lemmas = sorted(set(lemmas))
 # === Step 2: Create index map for unique lemmas (proper numbering) ===
 lemma_index = {lemma: f"{i+1:06d}" for i, lemma in enumerate(lemmas)}
 
-# === Step 3: Collect all tagged text files ===
-text_paths = []
-for folder in sorted(TAGGED_BASE.iterdir()):
-    if not folder.is_dir():
-        continue
-    for text_file in sorted(folder.rglob("*.txt")):
-        text_paths.append(text_file)
+# === Step 3: Collect human tagged text files ===
+human_dir = TAGGED_BASE / "human"
+if not human_dir.is_dir():
+    raise FileNotFoundError(f"Human tagged corpus directory not found: {human_dir}")
+text_paths = sorted(human_dir.rglob("*.txt"))
+if not text_paths:
+    raise ValueError(f"Human tagged corpus contains no .txt files: {human_dir}")
 
 # === Step 4: Assign file IDs ===
 file_id_map = {}
@@ -45,35 +44,6 @@ text_infos = []
 for text_file in text_paths:
     fid = file_id_map[text_file]
 
-    # Top-level folder under corpus/07_tagged/
-    folder = text_file.relative_to(TAGGED_BASE).parts[0]
-
-    # ----- SOURCE -----
-    source = "human" if folder == "human" else "ai"
-
-    # ----- PROMPT -----
-    if folder == "human":
-        prompt = "human"
-    elif folder.startswith("generic_"):
-        prompt = "generic"
-    elif folder.startswith("summary_guided_"):
-        prompt = "summary_guided"
-    else:
-        prompt = "unknown"
-
-    # ----- MODEL -----
-    # Expected folder formats:
-    #   human
-    #   generic_gpt
-    #   summary_guided_gpt
-    if folder == "human":
-        model = "human"
-    else:
-        # model is whatever comes after the last underscore
-        # generic_gpt -> gpt
-        # summary_guided_gpt -> gpt
-        model = folder.split("_")[-1].lower()
-
     # Extract lemmas from 3rd column (word, tag, lemma) in tagged files
     present = set()
     with text_file.open(encoding="utf-8") as tf:
@@ -85,9 +55,9 @@ for text_file in text_paths:
     text_infos.append({
         "id": fid,
         "name": text_file.name,
-        "source": source,
-        "prompt": prompt,
-        "model": model,
+        "source": "human",
+        "prompt": "human",
+        "model": "human",
         "lemmas": present
     })
 
