@@ -14,7 +14,7 @@ def fmt_loading(x):
     return s              # fallback
 
 # Step 1: Load rotated matrix
-rotated = pd.read_csv("sas/output_cl_st1_ph3_andressa/rotated.csv")
+rotated = pd.read_csv("sas/output_cl_st1_ph4_andressa/rotated.csv")
 
 # Step 2: Load index_keywords.txt
 id_to_word = {}

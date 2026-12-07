@@ -1,0 +1,2 @@
+variables loading on this pole = 25
+activity (-.71), value (-.61), skill (-.58), socialize (-.58), sub (-.54), general (-.53), cope (-.52), lack (-.51), allow (-.50), top (-.49), community (-.47), society (-.47), case (-.46), term (-.42), focus (-.41), improve (-.41), level (-.40), reject (-.40), affect (-.39), event (-.38), join (-.38), horrible (-.36), include (-.36), male (-.35), continue (-.32)

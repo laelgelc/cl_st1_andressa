@@ -1,0 +1,2 @@
+variables loading on this pole = 38
+light (.82), dark (.77), front (.70), eye (.68), wake (.67), silence (.64), smile (.62), chest (.61), god (.61), weight (.60), apartment (.58), pathetic (.58), ok (.54), holiday (.52), kill (.52), hug (.51), imagine (.51), lie (.49), sleep (.47), tear (.46), remind (.44), scroll (.43), full (.42), heavy (.42), bed (.40), morning (.40), car (.39), super (.37), cry (.35), anxious (.34), invisible (.34), entire (.33), quiet (.33), constant (.32), joke (.32), phone (.32), terrible (.31), face (.30)

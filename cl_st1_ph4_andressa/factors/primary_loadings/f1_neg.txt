@@ -1,0 +1,2 @@
+variables loading on this pole = 5
+discord (-.67), member (-.42), ai (-.39), toxic (-.34), bore (-.32)

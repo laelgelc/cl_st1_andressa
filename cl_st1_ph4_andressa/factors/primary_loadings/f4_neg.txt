@@ -1,0 +1,2 @@
+variables loading on this pole = 29
+dad (-.73), mother (-.70), sibling (-.67), anybody (-.61), child (-.55), stress (-.55), somebody (-.53), brother (-.52), husband (-.51), dog (-.48), sister (-.48), miserable (-.46), throw (-.46), father (-.45), buy (-.44), possible (-.44), wife (-.43), accept (-.41), future (-.40), marry (-.40), treat (-.40), therapy (-.38), childhood (-.37), ugly (-.35), low (-.34), believe (-.33), depressed (-.33), decide (-.32), sick (-.31)
