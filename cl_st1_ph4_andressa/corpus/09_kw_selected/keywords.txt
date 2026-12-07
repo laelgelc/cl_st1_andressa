@@ -32,7 +32,6 @@ awkward
 back
 bad
 bar
-bc
 bear
 beautiful
 become
@@ -61,7 +60,6 @@ burden
 busy
 buy
 call
-cant
 car
 care
 career
@@ -132,7 +130,6 @@ discord
 distance
 dm
 dog
-dont
 dream
 drink
 drive
@@ -257,7 +254,6 @@ husband
 idea
 idk
 ignore
-im
 imagine
 important
 impossible
@@ -274,7 +270,6 @@ irl
 isolate
 isolation
 issue
-ive
 job
 join
 joke
@@ -414,6 +409,7 @@ reason
 reddit
 regret
 reject
+rejection
 relate
 relationship
 remember
@@ -434,12 +430,14 @@ say
 scare
 school
 scroll
+search
 second
 see
 seem
 self
 send
 sense
+set
 sex
 share
 shit
@@ -528,6 +526,8 @@ touch
 tough
 town
 toxic
+trauma
+travel
 treat
 true
 trust

@@ -9,8 +9,6 @@ python select_kws_stratified.py \
     --max-total 575
 # Output: corpus/09_kw_selected
 
-
-
 rm -rf columns columns_clean
 python columns.py
 # Output: columns, columns_clean, file_ids.txt, index_keywords.txt

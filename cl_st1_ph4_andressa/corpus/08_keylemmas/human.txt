@@ -27,7 +27,6 @@ see 659
 work 645
 something 591
 need 590
-im 588
 like 561
 way 547
 everyone 546
@@ -53,7 +52,6 @@ school 371
 nothing 362
 give 360
 lot 360
-dont 349
 own 349
 end 343
 same 342
@@ -192,7 +190,6 @@ couple 120
 weird 120
 shit 119
 big 118
-ive 118
 partner 118
 age 117
 situation 117
@@ -227,7 +224,6 @@ gonna 103
 busy 102
 health 101
 issue 101
-cant 100
 question 100
 money 99
 head 98
@@ -531,7 +527,6 @@ tough 38
 visit 38
 weight 38
 apartment 37
-bc 37
 career 37
 curious 37
 happiness 37
@@ -999,3 +994,8 @@ crack 15
 cute 15
 destroy 15
 discover 15
+dislike 15
+doctor 15
+ear 15
+endless 15
+exam 15
