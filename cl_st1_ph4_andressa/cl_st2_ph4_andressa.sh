@@ -2,10 +2,10 @@ set -e
 
 python keylemmas.py \
     --input corpus/07_tagged/human \
-    --output ../cl_st1_ph3_andressa/corpus/08_keylemmas
+    --output corpus/08_keylemmas
 
 python select_kws_stratified.py \
-    --input ../cl_st1_ph3_andressa/corpus/08_keylemmas/human.txt \
+    --input corpus/08_keylemmas/human.txt \
     --max-total 575
 # Output: corpus/09_kw_selected
 
