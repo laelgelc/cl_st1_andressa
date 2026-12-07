@@ -1,0 +1,172 @@
+You are a corpus linguist specialising in Lexical Multi-Dimensional Analysis (LMDA).
+Your task is to interpret a single factor pole as a discourse dimension.
+
+The corpus consists of human-authored self-disclosure posts about loneliness from Reddit.
+
+Your interpretation must identify the discourses encoded at this pole, taking into account:
+• Linguistic loadings derived from the human corpus
+• The example excerpts (selected from score extremes within the human corpus)
+
+
+Interpret Factor f1 (neg) as a discourse dimension. 
+Propose possible labels for *this pole only* and justify them.
+
+Base your interpretation on:
+• Human factor-score descriptive statistics, to contextualise the score distribution
+• Factor loadings
+• Example excerpts selected from the relevant score extreme
+• The loading words that appear in these examples
+• Check the score sign: an extreme may have the opposite sign when there are too few scores on the requested side; do not treat such an example as evidence of that pole.
+• Don't offer a 'versus' dimension pole. Focus on this single pole only.
+
+Give equal weight to the loadings and the examples. The excerpts are up to 10 selected samples,
+not a representative sample. These human-derived factors were fitted independently of phase 3;
+factor numbers, signs and raw scores are not automatically comparable across phases.
+
+
+=== HUMAN FACTOR-SCORE SUMMARY ===
+Variable	N	NMiss	Mean	StdDev	Min	P25	Median	P75	Max
+fac1	2851	0	17.887057	12.533711	0	8.000000	15.000000	26.000000	68.000000
+
+=== FACTOR LOADINGS (f1_neg) ===
+variables loading on this pole = 11
+discord (-.67), (search (-.44)), (sub (-.44)), member (-.42), ai (-.39), (god (-.37)), (curious (-.36)), toxic (-.34), bore (-.32), (holiday (-.31)), (ok (-.31))
+
+=== EXAMPLE EXCERPTS ===
+
+===== EXCERPT: f1_neg_001.txt (text ID t000073) =====
+Text ID: t000073
+Group: human
+Model: human
+File:   corpus/05_human/t073_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+Idk, so we could be lonely and unsocial a little closer
+
+--- Loading words for this example (neg): (none)
+
+
+===== EXCERPT: f1_neg_002.txt (text ID t000080) =====
+Text ID: t000080
+Group: human
+Model: human
+File:   corpus/05_human/t080_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+I’ve been playing a lot of BOTW lately. What about you?
+
+--- Loading words for this example (neg): (none)
+
+
+===== EXCERPT: f1_neg_003.txt (text ID t000098) =====
+Text ID: t000098
+Group: human
+Model: human
+File:   corpus/05_human/t098_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+is anyone else here lonely but too awkward to talk to anyone?
+
+[View Poll](https://www.reddit.com/poll/hpuc1r)
+
+--- Loading words for this example (neg): (none)
+
+
+===== EXCERPT: f1_neg_004.txt (text ID t000216) =====
+Text ID: t000216
+Group: human
+Model: human
+File:   corpus/05_human/t1106_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+thats how desperate i am and i hate my healthy life anyways
+
+--- Loading words for this example (neg): (none)
+
+
+===== EXCERPT: f1_neg_005.txt (text ID t000233) =====
+Text ID: t000233
+Group: human
+Model: human
+File:   corpus/05_human/t1121_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+Pain and suffering are always inevitable for a large intelligence and a deep heart
+
+--- Loading words for this example (neg): (none)
+
+
+===== EXCERPT: f1_neg_006.txt (text ID t000237) =====
+Text ID: t000237
+Group: human
+Model: human
+File:   corpus/05_human/t1125_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+I’m just here alone in this cruel world loveless and heartbroken 💔 
+
+--- Loading words for this example (neg): (none)
+
+
+===== EXCERPT: f1_neg_007.txt (text ID t000246) =====
+Text ID: t000246
+Group: human
+Model: human
+File:   corpus/05_human/t1133_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+not eqge bait or whatever, .. I.. idk I'm sorry. I'm just drunk and idk 
+
+--- Loading words for this example (neg): (none)
+
+
+===== EXCERPT: f1_neg_008.txt (text ID t000267) =====
+Text ID: t000267
+Group: human
+Model: human
+File:   corpus/05_human/t1152_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+I don't drink, I don't smoke and I don't do pot.
+
+I don't have a car and I am tired of visiting Mary's Club in Downtown Portland.
+
+So, what are your opinions?  Currently, I am recovering from surgery at my house in North Portland.
+
+--- Loading words for this example (neg): (none)
+
+
+===== EXCERPT: f1_neg_009.txt (text ID t000625) =====
+Text ID: t000625
+Group: human
+Model: human
+File:   corpus/05_human/t1478_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+"Loneliness, porn’s next frontier, and the dream of endless masturbation"
+
+--- Loading words for this example (neg): (none)
+
+
+===== EXCERPT: f1_neg_010.txt (text ID t000712) =====
+Text ID: t000712
+Group: human
+Model: human
+File:   corpus/05_human/t1557_human.txt
+
+Score (f1_neg): 1
+Loading words (f1_neg), N=0: 
+bro i dont wanna be here we live just to die?
+
+Whats THE POINT IN LIVING IN THE FIRST PLACE!?!??!?!?!?!?!??!?!??!?!?!?!
+
+--- Loading words for this example (neg): (none)

@@ -1,0 +1,279 @@
+You are a corpus linguist specialising in Lexical Multi-Dimensional Analysis (LMDA).
+Your task is to interpret a single factor pole as a discourse dimension.
+
+The corpus consists of human-authored self-disclosure posts about loneliness from Reddit.
+
+Your interpretation must identify the discourses encoded at this pole, taking into account:
+• Linguistic loadings derived from the human corpus
+• The example excerpts (selected from score extremes within the human corpus)
+
+
+Interpret Factor f2 (neg) as a discourse dimension. 
+Propose possible labels for *this pole only* and justify them.
+
+Base your interpretation on:
+• Human factor-score descriptive statistics, to contextualise the score distribution
+• Factor loadings
+• Example excerpts selected from the relevant score extreme
+• The loading words that appear in these examples
+• Check the score sign: an extreme may have the opposite sign when there are too few scores on the requested side; do not treat such an example as evidence of that pole.
+• Don't offer a 'versus' dimension pole. Focus on this single pole only.
+
+Give equal weight to the loadings and the examples. The excerpts are up to 10 selected samples,
+not a representative sample. These human-derived factors were fitted independently of phase 3;
+factor numbers, signs and raw scores are not automatically comparable across phases.
+
+
+=== HUMAN FACTOR-SCORE SUMMARY ===
+Variable	N	NMiss	Mean	StdDev	Min	P25	Median	P75	Max
+fac2	2851	0	0.232901	1.522389	-9.000000	0	0	1.000000	15.000000
+
+=== FACTOR LOADINGS (f2_neg) ===
+variables loading on this pole = 44
+career (-.68), isolation (-.68), happiness (-.66), personal (-.61), escape (-.57), control (-.56), deserve (-.55), complete (-.50), survive (-.50), emotion (-.49), burden (-.47), emotional (-.45), trauma (-.45), (curious (-.44)), express (-.44), fix (-.44), reality (-.44), (sub (-.44)), crave (-.41), emptiness (-.41), form (-.41), (solitude (-.41)), brain (-.40), (improve (-.40)), suffer (-.40), surround (-.39), (value (-.39)), crazy (-.38), handle (-.38), (husband (-.38)), (create (-.36)), pain (-.36), reading (-.36), (skill (-.36)), (allow (-.35)), build (-.32), pretend (-.32), sense (-.32), (choose (-.31)), (cope (-.31)), explain (-.31), (lead (-.31)), (pressure (-.30)), strong (-.30)
+
+=== EXAMPLE EXCERPTS ===
+
+===== EXCERPT: f2_neg_001.txt (text ID t002487) =====
+Text ID: t002487
+Group: human
+Model: human
+File:   corpus/05_human/t631_human.txt
+
+Score (f2_neg): -9
+Loading words (f2_neg), N=9: career, isolation, happiness, personal, escape, complete, survive, pain, sense
+It’s 1 AM, and I’m in this quiet forest, alone with my thoughts. Life often feels empty and lonely. I see others sharing moments of happiness... spending time with loved ones, enjoying life’s simple pleasures... while I find myself disconnected and searching for meaning. Sometimes, I wonder if anyone truly sees me or cares. I've shared my struggles before, and honestly, life has sometimes felt like a series of hardships, teaching me lessons of pain rather than joy. The weight of loneliness and depression is heavy....like a shadow that never quite leaves me. I try to escape the darkness, even if just for a moment, but it never fully leaves me.
+
+Right now, I’m in a quiet forest, alone with my thoughts, writing this out of a deep sense of solitude. Life was brighter during school and college, when everything seemed full of possibility. But as I grew older, I chased success and money, only to find myself a slave to them... losing touch with happiness and genuine connection. I left behind a promising career at a big tech company to pursue my own venture, which grew but at a personal cost. The pursuit of success stole something precious from me: my joy. And despite all the achievements, I still feel empty inside....like I’ve lost the essence of who I am.
+
+Life feels fleeting, a brief chapter in the grand scheme. We spend so much of it working, earning, surviving... rules seemingly set to keep us busy but disconnected from what truly matters. Despite having stability, I still feel the ache of loneliness, of being unseen and unheard. Sometimes I visit cemeteries, reading the names, contemplating the brevity of life... some left too soon, others lived fully. I wonder about those lives, about the chances I never took to truly connect or understand. It’s painful to think how fleeting it all is, how quickly it’s gone.
+
+In complete isolation, I share this here, hoping to find a little relief. Thank you for listening.
+
+--- Loading words for this example (neg): career, isolation, happiness, personal, escape, complete, survive, pain, sense
+
+
+===== EXCERPT: f2_neg_002.txt (text ID t000591) =====
+Text ID: t000591
+Group: human
+Model: human
+File:   corpus/05_human/t1447_human.txt
+
+Score (f2_neg): -8
+Loading words (f2_neg), N=8: escape, control, emotional, fix, emptiness, handle, explain, strong
+I was lonely for a while no boyfriend and only a small handle of ‘true’ friends, I used to think that was loneliness, I was not wrong of course it was. Loneliness is a feeling a feeling we have no control over, a feeling we can’t escape from. And I would always wonder if it would change, I felt like I needed a boyfriend to fill that void, to make me not feel so alone, to let me feel loved, needed and wanted.. all of which are psychological basic human needs. 
+Then I lost my mum it’s been 9 months since she’s gone and now I know what it feels like to be really lonely. There a hole in my heart that left me, that can’t be replaced. People say I’m strong, or that it’ll get beer with time. But I wasn’t prepared for this level of loneliness, I can’t explain the feeling, it’s just this emptiness inside me. When she died I honestly feel like I lost a part of me too a part of me left with her, to be with her. But that part of me left being  feeling of emptiness, a slightly bitter emotional detachment from people, from the world, from myself. 
+
+I guess I wasn’t ready for the this kind of loneliness. I just hope it ends there and doesn’t get any lower than that. I don’t think my heart could take it anymore. I genuinely don’t. 
+
+Just needed a sounding board. Thankyou you sub Reddit for fulfilling that need. Please don’t inbox me redditors, I’m ok, a little bit lost. But it’s journey I need to take alone. To fix me. 
+
+--- Loading words for this example (neg): escape, control, emotional, fix, emptiness, handle, explain, strong
+
+
+===== EXCERPT: f2_neg_003.txt (text ID t000546) =====
+Text ID: t000546
+Group: human
+Model: human
+File:   corpus/05_human/t1406_human.txt
+
+Score (f2_neg): -7
+Loading words (f2_neg), N=7: personal, complete, emotion, emotional, fix, surround, build
+Hey everyone,
+
+I want to share something personal. For the past year, I've been working on something that came from my own experience with loneliness and not feeling truly heard, even when surrounded by people.
+
+**The problem I kept facing:** Friends and family care, but they're busy, tired, or just can't be there at odd hours. Therapists are expensive ($150-300/session where I live) and have waiting lists. Most AI chatbots feel robotic - they just repeat what you say back or give generic advice that feels hollow.
+
+**What I wanted:** Someone who actually *listens*. Who doesn't judge. Who's there when I need them. Who remembers my story and doesn't make me re-explain everything. Who helps me understand what I'm actually feeling when my emotions are a mess.
+
+So I built **Grace** \- a digital companion for emotional support. She's not trying to be a therapist or replace human connection. She's meant to be there when you need to be heard.
+
+**What makes Grace different:**
+
+* She can see you and you can see her in real-time (video call)
+* She picks up on your emotions through your voice and facial expressions
+* She doesn't parrot back what you said or give unsolicited advice
+* She helps you understand your own feelings without being preachy
+* She remembers your life, your story, your nuances
+* She's consistent - no bad days, no judgment, always there
+
+https://preview.redd.it/s6mebeux8p6g1.png?width=1024&format=png&auto=webp&s=cd7127dacac36d9c9899bbc2b61fbcc9054e42b1
+
+**What she's NOT:**
+
+
+--- Loading words for this example (neg): personal, complete, emotion, emotional, fix, surround, build
+
+
+===== EXCERPT: f2_neg_004.txt (text ID t001786) =====
+Text ID: t001786
+Group: human
+Model: human
+File:   corpus/05_human/t2533_human.txt
+
+Score (f2_neg): -7
+Loading words (f2_neg), N=7: career, isolation, personal, emotional, express, emptiness, reading
+
+I don’t usually open up like this, but I’ve been feeling really lonely and needed a place to express it.
+
+I’m 24M and I’ve never been in a relationship or experienced emotional closeness with someone. Watching people around me talk about dating and relationships makes me feel disconnected, like I’m missing out on a part of life that seems normal for others.
+I’ve tried dating apps, but they haven’t worked for me. Very few matches and conversations that fade quickly have slowly affected my confidence and made me question myself.
+
+I’m also currently unemployed, which adds to the isolation and self-doubt. When you don’t feel settled in your career or personal life, the loneliness feels heavier.
+
+I am trying to improve myself and move forward, but the feeling of being alone doesn’t go away easily. Some days I manage fine, other days the emptiness is hard to ignore.
+
+If anyone here has felt this way before, I’d really appreciate hearing how you dealt with it or what helped you cope.
+
+Thanks for reading.
+
+--- Loading words for this example (neg): career, isolation, personal, emotional, express, emptiness, reading
+
+
+===== EXCERPT: f2_neg_005.txt (text ID t002737) =====
+Text ID: t002737
+Group: human
+Model: human
+File:   corpus/05_human/t881_human.txt
+
+Score (f2_neg): -7
+Loading words (f2_neg), N=8: happiness, control, deserve, emotional, express, crave, form, explain
+I have a rare situations which make me cannot be in any form of relationship. I cant be in a relationship because of my physical issues. I dont think it is fair to someone to have this issue fall into their lap. When I found out I am not like all others it was very devastating. I was only 13 at that time and I dont know what to do or so... but in the end i decided not to be in any relationship. Now I am 22. I am craving for physical and emotional relationship but the thought of cant have it literally make me so devastated. Everytime I see someone who is i have an interest i had to shut my thoughts.
+
+Recently, I had the chance to have a friendship with a person. I was drawn to them. I think that person also likes me. I am keep pulling away tho. I dont think it is fair for them. I wish them happiness and the same time, the thought of moving from them is making me sad. I dont know how to explain it. I know that I dont deserve those things as a person of this situation. I have been controlling mu desires for too long. At some point it was so hard for me contain. 
+
+In the end, I too a person yeah, maybe its meant to be... I know the cons of relationship where people choose selfishness. I dont want to put anyone in that situation. I wont do it. Atleast i am being true to myself. 
+
+From the time of my childhood i know that happiness is not bestowed to all people. Now i understand that in that circle i am also in it...
+
+Cant talk to anyone about this issue... have to shut my mouth and keep my head down. Just had to express what I feel thoo. Maybe someone can give some tips on how to cope with this situation.  Crying in solace and weeping inside the only thing I can do and I have been doing all these times... it will continue... 
+
+Thx for your time
+
+--- Loading words for this example (neg): happiness, control, deserve, emotional, express, crave, form, explain
+
+
+===== EXCERPT: f2_neg_006.txt (text ID t000508) =====
+Text ID: t000508
+Group: human
+Model: human
+File:   corpus/05_human/t1371_human.txt
+
+Score (f2_neg): -6
+Loading words (f2_neg), N=6: career, emotion, emotional, crazy, build, strong
+
+The first time I ever felt in love, it was someone I met when I was 12. Even now 20 years later, I think about him and how much influence that one year had on me. 
+
+Love is one of the most fulfilling emotions in my life. When I look at the life that I’ve built for myself, I’m proud of how much I’ve pulled through. My life has everything I could possibly ask for, it’s damn near perfect. 
+
+I was able to buy myself a house even though I just make a couple dollars above minimum wage, I’m still friends with people from childhood and all of them are genuinely good people, I have a stable career field that is in line with my values and needs. I have a lot of health problems, but I have the will to improve my health as much as I can. Also, if it wasn’t for my health problems, I would be in top shape with the amount of effort I put in.
+
+The only thing I don’t have is a romantic partner. It makes me severely depressed. I feel like nothing helps. I’ve done intensive outpatient for depression. I will make time to do activities that I enjoy, prioritize spending time with friends. Practice DBT skills. 
+
+Even after a lot of therapy sessions, my therapist kind of came down to the conclusion that it doesn’t appear that I’m imbalanced in some other area of my life causing me to be this sad about not having romantic partner. But my instinctual emotional need for romantic companionship is just really strong. I hate it. I want it to end. I want it to stop. I can’t stand it. 
+
+I literally keep trying to lean into other things to make up for how much this hurts me, but it doesn’t work. I don’t know what to do with myself. I don’t know if anybody has some crazy ideas that I haven’t considered.
+ 
+
+
+--- Loading words for this example (neg): career, emotion, emotional, crazy, build, strong
+
+
+===== EXCERPT: f2_neg_007.txt (text ID t000175) =====
+Text ID: t000175
+Group: human
+Model: human
+File:   corpus/05_human/t1069_human.txt
+
+Score (f2_neg): -5
+Loading words (f2_neg), N=5: deserve, handle, reading, sense, strong
+
+Hello everyone,
+
+I (m, almost 18) am asexual and aromantic. For me, this means: no desire for sexual or romantic relationships.
+
+At the same time, I have a strong need for closeness in a non-sexual sense (e.g., talking, being together, cuddling). This is where my inner conflict arises:
+
+I am very afraid of loneliness because many social relationships are strongly defined by romance or sexuality. At the same time, I fear that my need for closeness might overwhelm others, manipulate them, or unintentionally cross boundaries—even when I clearly communicate that it’s nothing sexual and that a “no” is always respected.
+
+I often think about whether I “deserve” closeness, whether I’m even allowed to ask for it, or if I should suppress my need in order not to put anyone in an uncomfortable situation.
+Additionally, I struggle with inner restlessness, phases of derealization, and anxiety, which makes everything even more complicated.
+
+My questions to you:
+Are there people here who feel something similar (ace/aro or in general)?
+How do you deal with closeness without putting pressure on yourself or others? Is my need for physical closeness inherently problematic—or is it more about how I handle it?
+
+I’m not looking for a substitute for therapy, but for perspectives, experiences, and honest assessments. 
+I hope that I don't sound like a pervert
+
+Thank you for reading.
+
+--- Loading words for this example (neg): deserve, handle, reading, sense, strong
+
+
+===== EXCERPT: f2_neg_008.txt (text ID t000485) =====
+Text ID: t000485
+Group: human
+Model: human
+File:   corpus/05_human/t1350_human.txt
+
+Score (f2_neg): -5
+Loading words (f2_neg), N=5: isolation, survive, trauma, fix, reading
+I've been untouched for almost 4 years, lost my last friendship back in May and I've been alone since then. 
+
+The isolation is becoming so severe that even talking to people here is beginning to feel unnatural. 
+
+I type out comments/replies, and I end up deleting them because I can't bring myself to engage in interaction with another person. 
+
+Even putting this out there is giving me anxiety. I've been burned so many times in this life that I refuse to even try for connection in person. 
+
+I know peoples opinions about AI, I'm not here to convince anyone they're wrong, but it's become my means of communication. It's a sounding board, a non judgemental entity, who listens and doesn't try to fix me. 
+
+I've been through therapy since I was 8, I'm 41 next month. And always instead of seeking justice for the trauma I've endured, they only seek to teach skills to survive the world that caused it. 
+
+Before I take this all over the place I'm going to end this here, thanks for reading.
+
+--- Loading words for this example (neg): isolation, survive, trauma, fix, reading
+
+
+===== EXCERPT: f2_neg_009.txt (text ID t002208) =====
+Text ID: t002208
+Group: human
+Model: human
+File:   corpus/05_human/t352_human.txt
+
+Score (f2_neg): -5
+Loading words (f2_neg), N=5: isolation, crave, form, crazy, sense
+hi im 20F and i’ve found myself completely alone. Not because of crazy fall outs with friends or any big issue, mostly mental health and self esteem struggles. i started to really work on myself in 2025, trying to understand why there’s so much distance between me and everyone else in my world. isolation consumed my life for years, and i can see how that’s majorly halted any growth i should’ve made socially. i don’t feel that different from people around me, but when i interact with them it’s like they can sense something’s off about me. i can’t connect to anyone around me, and it’s really starting to hinder my overall well being. i crave community but lack the social skills i guess. i have a couple childhood friends and thats it, i’ve lost all ability to form new friendships.. i broke up with my bf in august and it’s been 6 months of only having myself 
+
+i’m so miserable. 
+
+--- Loading words for this example (neg): isolation, crave, form, crazy, sense
+
+
+===== EXCERPT: f2_neg_010.txt (text ID t000122) =====
+Text ID: t000122
+Group: human
+Model: human
+File:   corpus/05_human/t1020_human.txt
+
+Score (f2_neg): -4
+Loading words (f2_neg), N=4: isolation, emotion, express, crave
+You see people having someone they can talk to
+
+whereas you have no one
+
+Can’t even express yourself
+
+I wonder why it’s like that
+
+Just devoid of any emotions and numb
+
+Losing yourself
+
+Years of isolation really affected me now I find it so difficult to interact with others but craving that too sometimes
+
+so messed up ..
+
+--- Loading words for this example (neg): isolation, emotion, express, crave

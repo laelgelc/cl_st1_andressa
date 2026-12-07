@@ -1,0 +1,219 @@
+You are a corpus linguist specialising in Lexical Multi-Dimensional Analysis (LMDA).
+Your task is to interpret a single factor pole as a discourse dimension.
+
+The corpus consists of human-authored self-disclosure posts about loneliness from Reddit.
+
+Your interpretation must identify the discourses encoded at this pole, taking into account:
+• Linguistic loadings derived from the human corpus
+• The example excerpts (selected from score extremes within the human corpus)
+
+
+Interpret Factor f4 (neg) as a discourse dimension. 
+Propose possible labels for *this pole only* and justify them.
+
+Base your interpretation on:
+• Human factor-score descriptive statistics, to contextualise the score distribution
+• Factor loadings
+• Example excerpts selected from the relevant score extreme
+• The loading words that appear in these examples
+• Check the score sign: an extreme may have the opposite sign when there are too few scores on the requested side; do not treat such an example as evidence of that pole.
+• Don't offer a 'versus' dimension pole. Focus on this single pole only.
+
+Give equal weight to the loadings and the examples. The excerpts are up to 10 selected samples,
+not a representative sample. These human-derived factors were fitted independently of phase 3;
+factor numbers, signs and raw scores are not automatically comparable across phases.
+
+
+=== HUMAN FACTOR-SCORE SUMMARY ===
+Variable	N	NMiss	Mean	StdDev	Min	P25	Median	P75	Max
+fac4	2851	0	0.336022	1.555983	-9.000000	0	0	1.000000	13.000000
+
+=== FACTOR LOADINGS (f4_neg) ===
+variables loading on this pole = 42
+dad (-.73), mother (-.70), sibling (-.67), anybody (-.61), child (-.55), stress (-.55), somebody (-.53), brother (-.52), husband (-.51), dog (-.48), sister (-.48), miserable (-.46), throw (-.46), father (-.45), (burden (-.44)), buy (-.44), possible (-.44), wife (-.43), (tomorrow (-.42)), accept (-.41), (eye (-.41)), future (-.40), marry (-.40), treat (-.40), (holiday (-.39)), therapy (-.38), childhood (-.37), (emotion (-.37)), (top (-.37)), (surround (-.36)), ugly (-.35), (horrible (-.34)), low (-.34), (trauma (-.34)), believe (-.33), depressed (-.33), (tear (-.33)), decide (-.32), (house (-.32)), (member (-.31)), sick (-.31), (survive (-.31))
+
+=== EXAMPLE EXCERPTS ===
+
+===== EXCERPT: f4_neg_001.txt (text ID t000391) =====
+Text ID: t000391
+Group: human
+Model: human
+File:   corpus/05_human/t1265_human.txt
+
+Score (f4_neg): -9
+Loading words (f4_neg), N=9: anybody, somebody, dog, sister, miserable, throw, possible, accept, future
+Parents hate me. Pretty sure my sister finds me as a horrible weird person. Antisocial. Don’t talk to anybody. I have the urge to cry all the time but I just hold it in. I feel I’ve forgotten to cry. Just wanna let it out but at the same time not want to. I have most of the things I’ve ever wanted but past that I’m just a failure. I’m a burden and shame to the people I try to surround myself with. I promised my self that I would just give up this time around but I keep giving in to false hope and it just hurts even more. My entire life I have this one picture engrained in my mind, and it’s that same look of disappointment people have of me, their anger, their sadness caused by me, their negative experiences, all because of me. I’ve said some pretty horrible things to defend myself in heated situations. Some of which I do mean because of repeated trauma but deep down I know they’re right. There’s this side of me that envisions wild success in the future but with that also comes the person that made it happen. I’ve contemplated many times. Some times after big things, sometimes casually, sometimes in my dreams. I know that I’ll never be able to be normal. I’ve just accepted it. I will always be the miserable person I am, no matter how good or how bad things get. I grew up with the sole mindset that I am the burden, I am the discrepancy, I am trash that needs to be thrown away. No one will ever love me, understand me. It’s a dog eat dog world. I just wish i was normal. So enough of the rant. Been thinking about it. Thought of all the possible ways but not sure which one would be the easiest and least painful. Also don’t know how to make it so that it will happen so casually that nobody will notice. Feel like my existence has no significance. I only consume and not give anything in return. Just wished that somebody loved and understood me. Not just for a moment but they really understand me. 
+
+--- Loading words for this example (neg): anybody, somebody, dog, sister, miserable, throw, possible, accept, future
+
+
+===== EXCERPT: f4_neg_002.txt (text ID t000808) =====
+Text ID: t000808
+Group: human
+Model: human
+File:   corpus/05_human/t1644_human.txt
+
+Score (f4_neg): -8
+Loading words (f4_neg), N=8: mother, child, husband, father, buy, marry, treat, decide
+You know I really surprised at how life has turned out for me! I have one child not because I didn’t want more but couldn’t have anymore. I had 5 miscarriages and one ectopic pregnancy but God blessed me finally with one daughter. There is nothing that I didn’t do for my daughter! She was my miracle baby. Today she is 33 years old and married. She lives in Georgia. This child has broken my heart! Her and her husband make more money in one year than I make in 10 years. She decided she didn’t think it was important to acknowledge my Birthday this year. It’s not about the money but the thought. She said she didn’t think we were buying each other anything anymore?? I never said that. I’m the only mother she will ever have and she just doesn’t care. She never calls me and I honestly don’t get to see he often. I’m just done being treated this way. I’m still married to her father but being married to him is like not being married at all he doesn’t touch me. I know that’s probably to much unwanted information but my life is so lonely! I just took for granted that I would have some grand kids like my friends but no I don’t think that’s ever going to happen. My mom died 9 years ago of cancer. She was my everything. I always thought of my mom on special days and bought her things all the time. I guess I thought my relationship with my daughter would be as good as my relationship with my mom but no! I love her more than anything but she has always been a selfish person. All I can do now is give it to God!
+
+--- Loading words for this example (neg): mother, child, husband, father, buy, marry, treat, decide
+
+
+===== EXCERPT: f4_neg_003.txt (text ID t002193) =====
+Text ID: t002193
+Group: human
+Model: human
+File:   corpus/05_human/t337_human.txt
+
+Score (f4_neg): -8
+Loading words (f4_neg), N=9: mother, brother, husband, sister, father, wife, accept, marry, treat
+I’m 31 years old. A bartender, a failed tattoo artist. I have two cats, and that’s basically it.
+
+I have a huge family. All those grandmothers, great-grandmothers, uncles and aunts, brothers and sisters. You wouldn’t fit them all into one restaurant. But I don’t communicate with any of them. My mother doesn’t love me — she actually hates me. My father ignored her insults and abuse. And my brothers… they always treated me with disrespect and contempt, because in our family hating and disrespecting someone is considered “normal.”
+
+In 2018, unable to take it anymore, I left home. I was 23. I regret not leaving earlier. And this whole huge family didn’t look for me — nobody cared. No one tried to find me.
+
+I have friends, but everyone has their own life. My closest friend has a husband and a daughter. We’ve been friends for 25 years, and it feels like we no longer have much to talk about. I know she loves me, but our paths are slowly drifting apart. I don’t blame her for it — that’s normal. I just miss her sometimes.
+
+I have friends, Artur and Alexey. Both are married, and although I know their wives and we get along well, I can’t be hanging out with them all the time — for obvious reasons.
+
+And so here I am: surrounded by crowds of people, not an orphan, fairly attractive and cheerful — yet painfully lonely. I wish I had someone I could call sometimes. Ask how their day went. Talk about our coworkers. Feel supported. Feel that I matter to someone. Find my person.
+
+I’ve tried before, mostly Tinder. But it rarely goes beyond chatting. All those Tinder interactions feel like the same boring job interviews. Even when I try to show initiative and creativity, people there seem so passive.
+
+And sometimes I think: what the hell am I doing wrong?!
+
+My therapist says I’m in a borderline state right now — I no longer allow people to treat me badly, but I still don’t understand how to accept care from others, even though I desperately need it.
+
+I don’t even know why I’m writing this. Probably just waiting for a miracle.
+
+--- Loading words for this example (neg): mother, brother, husband, sister, father, wife, accept, marry, treat
+
+
+===== EXCERPT: f4_neg_004.txt (text ID t002209) =====
+Text ID: t002209
+Group: human
+Model: human
+File:   corpus/05_human/t353_human.txt
+
+Score (f4_neg): -7
+Loading words (f4_neg), N=7: child, sister, throw, marry, treat, believe, depressed
+I don’t know if I’m just trying to vent or get advice. 
+
+Seriously considering divorce but have no where to go with my children and my income alone is only $300 every two weeks due to not being able to get a real job but also can’t go to a doctor to have my medical issues tha t are preventing me from working a real job looked at so I don’t think there is even a way to apply for disability. I’ve spent 12 years being treated poorly by his friends and family and him never sticking up for me and after this last time he yelled at me for me simply talking to one of them and threw a can at me only for them to tell him he did nothing wrong. I don’t know what to do and I’m so tired of feeling trapped. He has never laid a hand on me but he has put multiple holes in the walls and door of the house. On top of everything he has allowed his friends to believe we had an open marriage and that it was because of me and it was one-sided for me when in reality it was him that was allowed to date not me, because he was cheating on me even when I was pregnant with our children with multiple women including one of his friends sister in law, so I allowed our marriage to be open so that he wasn’t hiding it from me anymore. And I only started trying to see someone last year, because he finally allowed it and they confronted him about it blaming me for everything again. I only married him because I had told my family I didn’t want to marry him over and over again because he kept people living in our house instead of letting our boy and girl have their own rooms but he asked their permission and they still said yes. I’ve become severely depressed, but have no one to talk to about anything because I feel like a burden to everyone.
+
+--- Loading words for this example (neg): child, sister, throw, marry, treat, believe, depressed
+
+
+===== EXCERPT: f4_neg_005.txt (text ID t002443) =====
+Text ID: t002443
+Group: human
+Model: human
+File:   corpus/05_human/t587_human.txt
+
+Score (f4_neg): -7
+Loading words (f4_neg), N=7: dad, child, miserable, buy, childhood, decide, sick
+i just wanna live like a normal person.. why cant i have that.. im always miserable.. 
+
+Hello everyone.. i hope some take the time to read this i just need to be heard. have you ever felt like you’ve been running your whole life?.. trying not to be miserable but really its just the way things will always be. im ending my life, tonight :)) 
+
+i grew up with no parents to care for me, my dad died when i was a baby bcs he overdosed with drugs and my mom was also an addict but decided to keep me… all throughout my childhood my mom beat me a week wont pass by where i wont get beaten to sleep. thats just how things were. the beating only stopped when i turned 16 bcs i decided to work, i was always not at home so my mom couldn’t do it anymore.. we rent a small apartment so eversince ive worked ive been paying that. i pay for my schooling too ever since 16… im 18 now but you know what makes this worse? im in fucking debt… my mom used my name to buy drugs 🙂 so now i owe money to people idk, ive been hiding for a few months now bcs theyre on the hunt for me to pay it.. im scared for my life and idk what to do.. they always come and beat me when they spot me.. i dont even have a friend or anything bcs my only friend got sick of it.. i just wanna end it all.. i just wanna kms.. im so depressed.. what im feeling and experiencing rn is something i wouldn’t wish on anyone.. 
+
+if ure gonna have children, please be responsible enough to actually take care of them… all ive wanted my entire life is to have stable education and a home where i felt safe.. but i couldnt have that i got the worst of the opposite. idk what to do anymore, by the time ive posted this im probably already kms.. ty for listening… atleast someone did for the first time…. 
+
+--- Loading words for this example (neg): dad, child, miserable, buy, childhood, decide, sick
+
+
+===== EXCERPT: f4_neg_006.txt (text ID t000106) =====
+Text ID: t000106
+Group: human
+Model: human
+File:   corpus/05_human/t1006_human.txt
+
+Score (f4_neg): -6
+Loading words (f4_neg), N=6: stress, dog, father, possible, treat, sick
+I had a psychotic break and my two best friends who lived with us now will only interact with me in official caretaker capacity, within office hours. Outside of that they treat me like I don't exist. Won't talk to me in the hall or like over text or something even when my parents get really intense just nothing. I feel like I'm not a good person anymore because I lost their friendship and because of how they treat me. Then there's my parents. To be fair they've always been abusive, but it's gotten so much more intense since they had to move in with all of us and they always take the girls' side, only come in to emotionally stress vomit on me then leave, and never come in to sit with me or like watch something of mine (i'm bedbound and they have a lifelong record of never and i mean never watching any media of mine no matter how short or how much better it would've made me feel it's only their shows). Then when they do come in, they're so mean. The scream at me and then tell me it's because I was lecturing them. "Lecturing" yesterday, was me vomiting neon yellow, angry, undigested stomach contents and acid into a pot and my father completely ignoring me and just having fun with the cat. And I don't mean like he had an arm on me or was being comforting, I mean like I wasn't even there. Just like always. Like even when I'm sick as a dog and trying not to aspirate vomit they find reasons to scream at me. I have literally *no one.* And as  a disabled person that physically needs other people to survive this is like the worst possible situation. It just makes me feel like I must be a bad person? Because if I'm not a bad person then why are things like this happening? What do you do as an adult that needs other people, when there are no other people?
+
+--- Loading words for this example (neg): stress, dog, father, possible, treat, sick
+
+
+===== EXCERPT: f4_neg_007.txt (text ID t001282) =====
+Text ID: t001282
+Group: human
+Model: human
+File:   corpus/05_human/t2075_human.txt
+
+Score (f4_neg): -6
+Loading words (f4_neg), N=6: mother, sibling, brother, sister, father, believe
+21m -Between drug addict parents, a dead brother, a sister that's in prison for unknowingly lacing my cousin, being passed between foster homes my whole life. Now I live in a family friend's house slowly putting my life together. With no actual mother or father figure, no sibling connection, loss of all my friends through moving, what in the actual fuck do I do? 
+The woman I loved more than anything turned out to not actually give a damn about me, I'm fit, 6,1 and decent looking so that's not the problem.
+It's gotten to the point that I could care less about making more friends. 
+Only thing that took my mind off of it was love which I don't even believe to be real anymore 
+It's hard not to be a nihilist sometimes 
+
+Only things this teaches me is being unfit for love makes you even more unfit for love 
+A world with nothing to pour my heart out too 
+
+--- Loading words for this example (neg): mother, sibling, brother, sister, father, believe
+
+
+===== EXCERPT: f4_neg_008.txt (text ID t000743) =====
+Text ID: t000743
+Group: human
+Model: human
+File:   corpus/05_human/t1585_human.txt
+
+Score (f4_neg): -5
+Loading words (f4_neg), N=5: dad, stress, father, future, decide
+I’m in between a lot of mess. I graduated in May and I’ve been looking for a job in my field for the past 5 months and I haven’t succeeded in it. My mental health is completely ruined. I just got my permit so I have 3 more years in hand to work in Canada. My father wants me to take time and slowly find a job. He wanted me to not stress about the future and just hopefully find a job. I’m exhausted with the stress of job hunting and lacking emotional support or empathy from around. I feel it will benefit me if I go back home and when I brought that up to my dad he instantly suppressed the idea and forced me to stay and promoted the idea of taking a vacation back home. I asked him what if I don’t end up settling here after the 3 years while deciding to go back home then. He backed it up with then I’d just get you married. I’m so lost I just wanted to go back now and build a life and he sees no life back there while also in the future if nothing works out he claims to get me married.
+
+--- Loading words for this example (neg): dad, stress, father, future, decide
+
+
+===== EXCERPT: f4_neg_009.txt (text ID t000972) =====
+Text ID: t000972
+Group: human
+Model: human
+File:   corpus/05_human/t1793_human.txt
+
+Score (f4_neg): -5
+Loading words (f4_neg), N=5: sibling, throw, future, therapy, believe
+I don't have anyone to say this, so just let me throw out everything. I'm so fucking tired of everything and this life sucks tbh. I want to say my emotions out but idk what I feel and what my emotions are really. I feel so sad and empty everyday, I don't feel like talking to anyone even my family and sibling and I feel like my soul is just dead and it's just there in my body. I don't have any friends other than my workplace. And I don't even trust them now cause they are just like other people right. I hangout with them but don't feel happy so I stopped that too. Even my dating life sucks, whoever I trust or love or whatever the f\*\*k I care about anyone, it's just worthless. I'm so done with life but idk what to do, so stuck that I don't even know my goals and my future. I have financial issues, overthinking issues, trust issues and just don't feel like I exist for myself anymore and I feel like this depression and anxiety will eat my brain someday. Tried everything to deal with this shit, good and bad things, even tried to believe god and worship him but end up awake all night making my mental health worse. I have tried therapy sessions like 4-5 times but it just doesn't help out. Idk what my emotions are and a therapist wants to know what makes feel sad. Like I JUST DON'T KNOW. Idk what to do anymore in my life. 
+
+--- Loading words for this example (neg): sibling, throw, future, therapy, believe
+
+
+===== EXCERPT: f4_neg_010.txt (text ID t001820) =====
+Text ID: t001820
+Group: human
+Model: human
+File:   corpus/05_human/t2564_human.txt
+
+Score (f4_neg): -5
+Loading words (f4_neg), N=5: mother, sibling, wife, accept, marry
+I’m 60(M?). I finally admitted to myself that I am transgender about 8 months ago, but I think I’ve known I’ve been transfem for more than 10 years. I have wanted to be a woman for that long anyway. 
+
+I grew up in a strict Catholic family and have recently finished a 44 year career in the Army - hyper masculine profession if there ever was one.
+
+I have been married for 30 years and we have 3 sons in their late 20s. There is no way that my wife would accept that I’m trans and she has significant physical and mental health issues. Two of my sons might accept the real me, if she were to surface. My mother and probably all of my five siblings would not accept me either. I think, however, that almost all of my 11 nieces and nephews would accept me. Minimum one who happens to be transmasc.
+
+Not sure if my assessment that no one would be  accepting of the real me, is me projecting, but I think I’ve thought about it long enough to be pretty much right.
+
+I’m not sure that I will ever be able to come out and be my authentic self. Ever.
+
+What’s holding me back? Mostly it’s my wife’s medical condition. If she divorced me, or worse, I would forsake the acceptance of my friends and family, in a nanosecond, to be me.
+
+But I am pretty much resigned to never being able to be myself, to continue to fake this persona that everyone else knows and likes, for the rest of my life. 
+
+And in doing so, I am  committing to be utterly alone for whatever length of time I have left in my life, because the real me will never speak to anyone, interact with anyone, or even touch anyone.
+
+The real me is destined to live inside me for eternity. 
+
+I’m not sure that there is anything else I can do, other than grin and bear it. 
+
+All that I guess l can hope from writing this, is that in some minuscule way, it will help to alleviate some of the loneliness I feel to the very centre of my being, every day. But probably not!
+
+Thanks for reading this to here. I hope you have a great week!
+
+--- Loading words for this example (neg): mother, sibling, wife, accept, marry

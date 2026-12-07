@@ -1,0 +1,251 @@
+You are a corpus linguist specialising in Lexical Multi-Dimensional Analysis (LMDA).
+Your task is to interpret a single factor pole as a discourse dimension.
+
+The corpus consists of human-authored self-disclosure posts about loneliness from Reddit.
+
+Your interpretation must identify the discourses encoded at this pole, taking into account:
+• Linguistic loadings derived from the human corpus
+• The example excerpts (selected from score extremes within the human corpus)
+
+
+Interpret Factor f1 (pos) as a discourse dimension. 
+Propose possible labels for *this pole only* and justify them.
+
+Base your interpretation on:
+• Human factor-score descriptive statistics, to contextualise the score distribution
+• Factor loadings
+• Example excerpts selected from the relevant score extreme
+• The loading words that appear in these examples
+• Check the score sign: an extreme may have the opposite sign when there are too few scores on the requested side; do not treat such an example as evidence of that pole.
+• Don't offer a 'versus' dimension pole. Focus on this single pole only.
+
+Give equal weight to the loadings and the examples. The excerpts are up to 10 selected samples,
+not a representative sample. These human-derived factors were fitted independently of phase 3;
+factor numbers, signs and raw scores are not automatically comparable across phases.
+
+
+=== HUMAN FACTOR-SCORE SUMMARY ===
+Variable	N	NMiss	Mean	StdDev	Min	P25	Median	P75	Max
+fac1	2851	0	17.887057	12.533711	0	8.000000	15.000000	26.000000	68.000000
+
+=== FACTOR LOADINGS (f1_pos) ===
+variables loading on this pole = 191
+go (.57), time (.57), like (.56), people (.55), know (.54), make (.54), year (.53), get (.52), try (.52), life (.51), walk (.51), feel (.50), much (.50), thing (.50), think (.50), one (.49), start (.49), friend (.48), take (.48), good (.47), want (.47), more (.46), other (.46), say (.46), way (.46), work (.46), keep (.45), something (.45), bad (.44), couple (.44), end (.44), force (.44), month (.44), only (.44), own (.44), back (.43), close (.43), few (.43), give (.43), part (.43), see (.43), while (.43), anything (.42), become (.42), group (.42), happen (.42), job (.42), lot (.42), most (.42), put (.42), school (.42), ask (.41), college (.41), come (.41), hard (.41), home (.41), live (.41), move (.41), person (.41), struggle (.41), expect (.40), last (.40), long (.40), lose (.40), next (.40), past (.40), situation (.40), tell (.40), week (.40), enough (.39), first (.39), high (.39), hit (.39), point (.39), reach (.39), realize (.39), relationship (.39), same (.39), sit (.39), sound (.39), space (.39), call (.38), day (.38), leave (.38), problem (.38), second (.38), able (.37), different (.37), everyone (.37), everything (.37), grow (.37), gym (.37), issue (.37), kind (.37), learn (.37), matter (.37), mean (.37), meet (.37), right (.37), stay (.37), stop (.37), change (.36), hold (.36), hour (.36), normal (.36), nothing (.36), someone (.36), whole (.36), chance (.35), find (.35), hurt (.35), real (.35), self (.35), show (.35), single (.35), spend (.35), study (.35), understand (.35), use (.35), advice (.34), begin (.34), big (.34), care (.34), consider (.34), feeling (.34), head (.34), many (.34), miss (.34), old (.34), reason (.34), small (.34), (story (.34)), talk (.34), turn (.34), word (.34), connection (.33), date (.33), fall (.33), (hang (.33)), laugh (.33), least (.33), (question (.33)), remember (.33), seem (.33), true (.33), (decide (.32)), (focus (.32)), guess (.32), hand (.32), happy (.32), heart (.32), help (.32), house (.32), isolate (.32), (kid (.32)), moment (.32), open (.32), parent (.32), step (.32), waste (.32), young (.32), alone (.31), bit (.31), break (.31), busy (.31), choose (.31), eat (.31), enjoy (.31), experience (.31), love (.31), (middle (.31)), nobody (.31), notice (.31), partner (.31), (quiet (.31)), social (.31), thanks (.31), thought (.31), (case (.30)), cause (.30), idea (.30), (party (.30)), post (.30), read (.30), room (.30), run (.30), sorry (.30), speak (.30), sure (.30), text (.30), wrong (.30)
+
+=== EXAMPLE EXCERPTS ===
+
+===== EXCERPT: f1_pos_001.txt (text ID t002632) =====
+Text ID: t002632
+Group: human
+Model: human
+File:   corpus/05_human/t776_human.txt
+
+Score (f1_pos): 68
+Loading words (f1_pos), N=68: go, time, like, people, know, make, year, get, try, life, feel, thing, think, one, start, friend, good, want, other, say, way, work, bad, end, month, only, back, few, give, anything, happen, lot, most, ask, come, hard, home, live, move, person, lose, tell, enough, first, point, reach, relationship, call, leave, second, everything, stay, stop, hold, chance, find, care, feeling, miss, old, reason, connection, date, true, alone, choose, sure, text
+I feel like one of my worst fears has been to end up alone. Now I am there. Completely alone.
+
+I always wanted a life of independence and I reached that. I’m completely independent and I live at peace within my home. There are times that I want a relationship, but I refuse to settle for anything less than I deserve because I’ve done that enough already. Majority of my friends never reach out first. Since I stopped, I never get a text or a call first, or at all.
+
+I got out of a relationship a little over two months ago and I miss him everyday like crazy. But I gave everything I had. Even if he came back with promises, I couldn’t trust it. I knew I had to start choosing myself and I feel like I do that everyday that he stays blocked, but it’s extremely hard. I feel like that was the one true connection that I would have a chance at finding.
+
+My best friend was an ex I dated years ago and we have always depended on each other emotionally. I reached a point where I questioned if the friendship was still healthy for the both of us. He started working nights and I could tell my neediness was a lot and I didn’t want to first, overwhelm him, and second, I didn’t want to depend on him. But he was the only person left in my life that I felt somewhat cared. We made the decision to go no contact and I blocked him to hold better discipline for myself. After we blocked each other, I called an old friend that was stationed with us years ago and he mentioned the possibility of my ex still having feelings and that being the reason why he’s around.
+That destroyed me.
+What I thought was my most genuine friendship was just a hope for me to give him another chance again? I don’t know. I don’t want to be the oblivious person and say “there’s no way” but I’m not sure. And maybe it’s not even worth trying to ask or find out. I feel like the best thing to do is move on but it’s been so difficult. I feel like I lost the two main people in my life in just a few months and idk what the hell has happened. This is extremely hard.
+
+--- Loading words for this example (pos): go, time, like, people, know, make, year, get, try, life, feel, thing, think, one, start, friend, good, want, other, say, way, work, bad, end, month, only, back, few, give, anything, happen, lot, most, ask, come, hard, home, live, move, person, lose, tell, enough, first, point, reach, relationship, call, leave, second, everything, stay, stop, hold, chance, find, care, feeling, miss, old, reason, connection, date, true, alone, choose, sure, text
+
+
+===== EXCERPT: f1_pos_002.txt (text ID t000879) =====
+Text ID: t000879
+Group: human
+Model: human
+File:   corpus/05_human/t1709_human.txt
+
+Score (f1_pos): 63
+Loading words (f1_pos), N=63: go, time, like, people, know, make, try, life, feel, much, think, start, friend, take, good, want, more, other, say, way, work, bad, own, close, part, see, group, job, lot, most, put, school, college, home, struggle, long, lose, realize, sit, day, everything, grow, gym, learn, stay, change, normal, nothing, someone, advice, care, feeling, small, talk, connection, date, guess, help, young, alone, nobody, social, thought
+Lately I’ve been dealing with a lot, but honestly the worst part isn’t even the outside stuff. It’s the loneliness. That constant feeling of being on the outside of everything.
+
+I didn’t go to college. I just started working shitty customer service, nothing special. I always thought I’d be more by now. I put so much pressure on myself to impress people, be someone, prove I’m smart. Now having a normal low-level job makes me feel like I already failed at life.
+
+I grew up mostly with my grandma, and I think that messed with me more than I realized. I don’t really know how to build close connections. I don’t have a solid friend group. I overthink everything I say. I don’t even know how people see me. Some days I feel okay about myself, other days I feel so pathetic and ugly. 
+
+Adhd didn’t help either. I wasn’t diagnosed when I was younger so school was a total mess. Couldn’t focus for my life, procrastinated everything, avoided friends, stayed home because of insecurities about how I look. I never built any good habits, so I know I’d probably struggle even if I went to uni now. My brain just never learned how to handle long projects, deadlines, sitting through boring lectures, and nobody ever taught me. Even now going out, gym (started recently), social stuff drains me fast. I feel awkward and anxious most of the time, kinda autistic in how I overthink everything.
+
+I’ve been trying to change though. Lost a lot of weight, started working out, taking care of my skin (meds for acne), small upgrades here and there. On the outside it kinda looks like progress. But realizing I’m 22 and I should be way ahead drains me of any positive thoughts.
+
+I don’t need a perfect life. I just want connection. Someone to talk to. Maybe date. Maybe just not feel like I’m doing everything alone. I’m scared of being a burden. I’m afraid people see me as unambitious or boring even though I know I’m not boring or unfunny. And I hate that my own brain makes everything harder than it probably is.
+
+So yeah, I guess I’m just writing this here because I don’t really have anyone to say it to. Any advice would be super appreciated 🖤
+
+--- Loading words for this example (pos): go, time, like, people, know, make, try, life, feel, much, think, start, friend, take, good, want, more, other, say, way, work, bad, own, close, part, see, group, job, lot, most, put, school, college, home, struggle, long, lose, realize, sit, day, everything, grow, gym, learn, stay, change, normal, nothing, someone, advice, care, feeling, small, talk, connection, date, guess, help, young, alone, nobody, social, thought
+
+
+===== EXCERPT: f1_pos_003.txt (text ID t002411) =====
+Text ID: t002411
+Group: human
+Model: human
+File:   corpus/05_human/t555_human.txt
+
+Score (f1_pos): 59
+Loading words (f1_pos), N=59: go, time, like, people, know, make, get, try, life, walk, feel, thing, one, start, friend, take, good, want, other, say, way, bad, see, become, most, school, home, person, struggle, expect, next, past, tell, first, point, relationship, same, sit, sound, call, day, problem, everything, grow, meet, hold, normal, nothing, whole, single, talk, laugh, house, open, alone, break, eat, social, text
+As the title says im so lonely.
+
+I recently broke up with my longterm boyfriend he was my best friend but we both decided it was best to become strangers again. 
+
+He was the person i told everything to he was my routine, my safe person where i went to with my problems, the one i laughed with the most its safe to say he was the light in my dark life. I know that sounds so dramatic, but in short ill tell you this ive always had a difficult house hold so i cant hold normal convos with my family dont want affection from them dont expect comfort yk the things people usually get out of families. 
+
+I am so lonely, i have 2 people in my life now since i broke up with him.
+
+Person 1. We basically bonded over our relationships because our boyfriends were friends well me and her are both single now so nothing to talk about anymore. We also barely see eachother even if we at the same uni our timetables dont match at all.
+
+Person 2. I text i barely get an answer, we grew apart and he focuses on other things which i dont blame him for at all, my point is cant really call it friendship anymore
+
+So yes im at uni "time of my life" as people tell me, well not for me. Like in highschool over always struggled to make of maintain friendships,  partly because im awkward not the most social person and just i am bad at it idk why it has always been that way it takes a certain type of person to be with me longterm.
+
+Well at uni i told myself im gonna be open to meeting new people no judgement imma just go for it, well or the person is fun at first but then becomes annoying to me or we exchange socials and then never talk again, or they literally walk past me and sit somewhere else. 
+Yes ive tried starting convos sitting next to them etc. 
+
+Its just i go to school alone.
+ i sit in class alone. I eat my lunch alone. And go home alone. In a whole day i talk to not one person or its a very quick convo, i feel so out of place all the time like what is my point of being here? 
+
+--- Loading words for this example (pos): go, time, like, people, know, make, get, try, life, walk, feel, thing, one, start, friend, take, good, want, other, say, way, bad, see, become, most, school, home, person, struggle, expect, next, past, tell, first, point, relationship, same, sit, sound, call, day, problem, everything, grow, meet, hold, normal, nothing, whole, single, talk, laugh, house, open, alone, break, eat, social, text
+
+
+===== EXCERPT: f1_pos_004.txt (text ID t002591) =====
+Text ID: t002591
+Group: human
+Model: human
+File:   corpus/05_human/t735_human.txt
+
+Score (f1_pos): 59
+Loading words (f1_pos), N=59: go, time, like, people, make, year, get, try, feel, much, thing, think, one, start, friend, take, good, want, more, say, keep, something, bad, couple, end, only, back, anything, most, put, come, long, enough, high, point, reach, realize, call, leave, meet, chance, find, hurt, real, self, show, begin, big, care, date, true, waste, alone, love, partner, thanks, read, sorry, sure
+Hey not really sure where to start this but I never really realized how alone I am. My partner of 7 years left me and it's been almost 3 years since. And all the people I thought were my friends too more than made obvious that wasnt true. After that my one and only best friend had my back. But lately even that has begun to slip. Ive dialed back me putting in all the effort and hell she even said im one of her BFFs because im easy to be around. Idk why that bothers me so much especially when she calls me her brother. I dont want anything from her but her friendship but it feels all so one sided. Especially lately, i dont want to keep her only for my self but she has never in the 13 years of being friends invited me to anything, and boundaries are only getting tighter with her. I feel like theres a gap thats only getting bigger and bigger. Especially since shes a woman, once she finds her partner there is a very high chance i wont even be an after thought anymore. I feel miserable. Ive tried to meet people. Tried a couple dates but ive hate the dating scene so much. 3/4ths of the women ive taken out just wanted a free meal or wanted to take advantage of me. When i tried focusing on keeping things fifty fifty, they ghost me and it feels the worse because i want something real! Im only 24 but with my birthday coming up i just feel like this loneliness is only going to get worse. Every "friend" i make always ends up never trying with me. Even after i make the effort to reach out make plans and make them feel involved. The one that hurt the most was when i planned an entire beach party with all my coworkers (20+ PEOPLE) and only 5 people showed. I felt like a joke. And the worst of it i dont have much hope on finding love again, and as a guy i dont think anyone wants anything to deal with me and having to forcefully face this reality is just depressing. If you reached this point of this long ass paragraph ig thanks for caring enough to read this far and also sorry for wasting yr time with my nonsense. 
+
+--- Loading words for this example (pos): go, time, like, people, make, year, get, try, feel, much, thing, think, one, start, friend, take, good, want, more, say, keep, something, bad, couple, end, only, back, anything, most, put, come, long, enough, high, point, reach, realize, call, leave, meet, chance, find, hurt, real, self, show, begin, big, care, date, true, waste, alone, love, partner, thanks, read, sorry, sure
+
+
+===== EXCERPT: f1_pos_005.txt (text ID t002258) =====
+Text ID: t002258
+Group: human
+Model: human
+File:   corpus/05_human/t402_human.txt
+
+Score (f1_pos): 58
+Loading words (f1_pos), N=58: like, people, make, year, get, try, walk, think, one, start, friend, take, want, more, keep, something, end, close, give, part, see, anything, become, come, hard, lose, tell, hit, point, reach, relationship, same, call, day, leave, second, everyone, kind, matter, right, someone, chance, real, single, spend, study, understand, turn, laugh, remember, happy, help, young, love, nobody, notice, room, text
+I’m in my final 3rd year of a math–computer science degree, and from day one I told myself I would make it. I’d succeed no matter what it took. And for two years straight, I did. I became the top of my class, the top of my major, even one of the top students in the country. But all the prizes, the applause, the “you’re brilliant” and “you have potential” they landed in an empty room inside me. They echoed, but they never filled anything.
+I walked the extra mile every single day. Woke up at 5 a.m., reached university before the staff, sometimes even argued with the security guard because I got there too early. I spent weekends buried in books studying subjects nobody else even tried to understand. Slowly, steadily, I climbed to the top.
+And that’s when I started noticing… the shift.
+People respected me more. Colleagues suddenly became friendly. My inbox exploded during exam season. Everyone wanted something, to explain that or help with that, everyone was kind, everyone was “close.” But once the grades were out, everyone vanished. No calls. No texts. Messages left on “seen.” It hit me the hardest with someone I had a crush on I thought she liked me. Turns out she liked my lecture notes more. And the cycle repeated every semester: warmth during exams, silence right after.
+I kept seeing the same pattern until it became painful to deny:
+No real friends.
+No real love.
+Just people needing me for what I could give them, then dropping me the second they were done.
+And sometimes I still trick myself with hope. Then I remember exactly how it ended before, and how it will probably end again.
+
+All this success, all these achievements, all this discipline came at a cost. I lost weekends. I lost relationships. I lost friends. I lost parts of myself my peace, my mind, a chance to just be young and happy. And honestly?
+I’d trade it all.
+For one real friend.
+For one real laugh.
+For a minute of warmth, for a second of real love.
+Because what’s the point of success if, at the end of the day, there’s no one left to share it with… not even yourself.
+
+--- Loading words for this example (pos): like, people, make, year, get, try, walk, think, one, start, friend, take, want, more, keep, something, end, close, give, part, see, anything, become, come, hard, lose, tell, hit, point, reach, relationship, same, call, day, leave, second, everyone, kind, matter, right, someone, chance, real, single, spend, study, understand, turn, laugh, remember, happy, help, young, love, nobody, notice, room, text
+
+
+===== EXCERPT: f1_pos_006.txt (text ID t001242) =====
+Text ID: t001242
+Group: human
+Model: human
+File:   corpus/05_human/t2039_human.txt
+
+Score (f1_pos): 57
+Loading words (f1_pos), N=57: go, time, like, know, make, try, life, feel, much, think, one, take, good, want, more, other, way, something, back, while, become, lot, put, school, come, home, live, long, past, high, point, realize, sit, space, grow, learn, right, stop, hold, someone, whole, chance, real, single, understand, feeling, miss, word, connection, heart, help, moment, step, alone, enjoy, experience, thought
+Lately I’ve been doing a lot of self-reflection, and I feel like I need to finally put some of these thoughts into words. I’ve been single my whole life, and as I approach my early 30s, it’s been sitting heavy on my heart. I still don’t have a girlfriend, and there are moments where it truly feels like something is missing in my life not out of loneliness alone, but out of wanting connection, companionship, and shared experiences.
+
+The one girl I liked back in high school went on to build a life with someone else, and while there’s no communication between us, I sometimes can’t help but wonder about the “what ifs.” I respected her space and her choices, but recently I’ve been thinking about whether I missed an opportunity by not acting when I had the chance. It’s not regret as much as reflection trying to understand myself better and learn from the past.
+
+With my birthday coming up, these feelings have become even more real. I wanted to take a trip to Las Vegas, but realizing I don’t have anyone to go with has made me pause. The long flight, being far from home, and knowing my family would worry has added to that hesitation. I want to be safe and responsible, but I also don’t want fear or overthinking to stop me from living my life or enjoying the moments I deserve.
+
+I’m sharing this because I’m at a point where I want to grow, take chances, and stop holding myself back but I also want to do it in a way that makes sense for me. I’m curious how others handle these crossroads in life. How do you balance being cautious while still allowing yourself to live fully? How do you know when it’s time to step out of your comfort zone instead of waiting for the “right” moment?
+
+--- Loading words for this example (pos): go, time, like, know, make, try, life, feel, much, think, one, take, good, want, more, other, way, something, back, while, become, lot, put, school, come, home, live, long, past, high, point, realize, sit, space, grow, learn, right, stop, hold, someone, whole, chance, real, single, understand, feeling, miss, word, connection, heart, help, moment, step, alone, enjoy, experience, thought
+
+
+===== EXCERPT: f1_pos_007.txt (text ID t002005) =====
+Text ID: t002005
+Group: human
+Model: human
+File:   corpus/05_human/t2732_human.txt
+
+Score (f1_pos): 56
+Loading words (f1_pos), N=56: time, like, people, know, make, get, try, life, walk, feel, think, one, friend, want, more, other, something, bad, give, see, put, college, come, hard, live, person, past, tell, realize, relationship, call, everyone, kind, stay, stop, normal, nothing, someone, chance, understand, big, care, reason, small, talk, seem, guess, happy, help, alone, break, enjoy, experience, notice, thanks, read
+I’ve always seen myself as someone who values alone time more than normal people. Since coming to college I’ve now truly noticed that I don’t enjoy talking and interacting with others. But I’m confused if I’m just bad with people or actually just like to be alone. It’s always been hard for me to partake in small talk and just act normal with people. Every morning I wake up and wonder what I’m even doing in this world, why was I put here? I try to answer this and tell myself this is how the universe made me and I should be happy to here. But I’m not happy. Everyone that walks past seems to give me looks as I must come off as unapproachable, but I actually see myself as a caring and helpful person. I don’t want to make it seem like I’m complimenting myself but I enjoy giving to people or helping them, if someone needs something I will always try to assist. If people would give me a chance and try to understand me I feel like we could relate. I’ve always viewed others as the “bad guys” but now I’ve realized I don’t give people the opportunity to get to know me because all my previous experiences has brought me nothing but emptiness. I want to live a normal guys life I think, but I guess it’s just not for me.  On top of it I have intense rosacea on my face and it’s seems to give off the image of me being a monster or alien to others. People will be walking with friends then stop talking when they pass to then just break out in laughter preceding to call me “red face” or “rosey” I witness that everyday, I try not to let it get to me but I can’t help it. I feel that it is a big reason why I’ve kind of just given up on people and trying to form relationships. No one cares what I feel on the inside they just see just see me at surface and that surface is to stay away from him. Thanks for reading this if you’d did.
+
+--- Loading words for this example (pos): time, like, people, know, make, get, try, life, walk, feel, think, one, friend, want, more, other, something, bad, give, see, put, college, come, hard, live, person, past, tell, realize, relationship, call, everyone, kind, stay, stop, normal, nothing, someone, chance, understand, big, care, reason, small, talk, seem, guess, happy, help, alone, break, enjoy, experience, notice, thanks, read
+
+
+===== EXCERPT: f1_pos_008.txt (text ID t002846) =====
+Text ID: t002846
+Group: human
+Model: human
+File:   corpus/05_human/t990_human.txt
+
+Score (f1_pos): 56
+Loading words (f1_pos), N=56: go, time, like, know, make, get, try, life, feel, much, one, friend, good, want, say, way, something, bad, own, part, see, while, anything, lot, most, ask, hard, expect, last, situation, sound, day, everyone, everything, mean, right, stay, hold, someone, understand, head, many, old, talk, word, remember, guess, happy, moment, experience, thought, post, read, sorry, sure, wrong
+Hey, I've never posted on something like this before. Sorry if something is wrong, please direct me in the right direction. 
+
+That's all I'm really asking for I guess. Direction. I don't have many friends anymore, and I recognize my role in that. There just isn't much I know of to do about it, nor do I seemingly have the initiative to pull it off, which again I recognize my part in. Now I sound like someone complaining for the sake of it without wanting to anything about it. Maybe I am.
+
+To be honest though, I feel like I deserve a good complaint though. I've been bottling everything up while trying to stay positive, and the ones I have tried talking to seemingly don't understand it the way I do, which I can't blame them for, everyone has their own experience.
+
+I have a lot of words to say. A lot of thoughts in my head. A lot. Good and bad. I've just not been of value to anyone lately. And I know I can't expect that from anyone necessarily, everyone has their own life going on. But that doesn't mean it isn't lonely sometimes. Honestly, I'm fine most of the time. I just have moments like this where I just wish to be heard. Or held. I don't remember the last time I was. 
+
+I'm on the road to recovery. I know I am. That's what makes it so hard. Knowing I'm going to recover without my old friends. Knowing they won't get to see me happy. Knowing that when I do have an off day like today, they aren't there to support me anymore. Again, I recognize my own role in my situation though. Which is why I'm not asking for sympathy from anyone. Just an ear. Thank you if you read this. I'm not yet sure what I'm doing.
+
+--- Loading words for this example (pos): go, time, like, know, make, get, try, life, feel, much, one, friend, good, want, say, way, something, bad, own, part, see, while, anything, lot, most, ask, hard, expect, last, situation, sound, day, everyone, everything, mean, right, stay, hold, someone, understand, head, many, old, talk, word, remember, guess, happy, moment, experience, thought, post, read, sorry, sure, wrong
+
+
+===== EXCERPT: f1_pos_009.txt (text ID t001231) =====
+Text ID: t001231
+Group: human
+Model: human
+File:   corpus/05_human/t2029_human.txt
+
+Score (f1_pos): 55
+Loading words (f1_pos), N=55: go, time, like, people, know, make, year, get, try, feel, thing, think, one, start, friend, take, more, other, way, work, end, month, own, close, see, group, lot, college, come, home, live, move, expect, lose, hit, realize, day, leave, everyone, issue, stay, someone, find, study, head, small, laugh, happy, house, open, alone, love, notice, thought, sure
+I’m a 20-year-old college sophomore and I’ve never really dealt with my mental health the way I should. I get depressed sometimes, stuck in my own head. But the one thing that always pulls me out is my friend group. There’s six of us who all live together in a small 1000 square foot apartment and it feels like some movie-type friendship I never thought I’d have
+
+Whenever I get in a hole mentally, I come home to laughing, music, random conversations, someone cooking, someone knocking on my door and it takes me out of it. I don’t think I’ve ever stayed truly depressed for more than a day because the house is so alive all the time. I know how rare that is.
+
+Sure, a lot of people I know live with their friends, but I noticed they all have separate “circles” of friends outside of their house and do a lot of stuff without each other.  None of their groups are even close to how tight we are. 
+
+It’s almost always all of us together, and somehow there’s never any issues.  No sub-groups, no people being left out. It just works and everyone is happy.  Some of us do have our separate (not as close) friends but we mainly just have each other.
+
+And recently I started thinking about studying abroad because I love adventure and trying new things… but the thought of losing 6 months of the little time I have left with them hit me way harder than I expected. It didn’t just make me think about being gone but it made me realize all this friendship is temporary. In two years we are all going to move out, graduate, spread across the country, and I’m going to have to live alone. And that terrifies me.
+
+ I don’t know if I’ll ever find another group of friends like this again. And thinking about how eventually I’ll be coming home to an empty house makes me scared that I’ll spiral or feel unbearably lonely.
+
+It’s like studying abroad opened this door in my mind where I suddenly see how fragile and temporary this all is. I just feel really lucky but also really scared for when it ends.
+
+--- Loading words for this example (pos): go, time, like, people, know, make, year, get, try, feel, thing, think, one, start, friend, take, more, other, way, work, end, month, own, close, see, group, lot, college, come, home, live, move, expect, lose, hit, realize, day, leave, everyone, issue, stay, someone, find, study, head, small, laugh, happy, house, open, alone, love, notice, thought, sure
+
+
+===== EXCERPT: f1_pos_010.txt (text ID t001349) =====
+Text ID: t001349
+Group: human
+Model: human
+File:   corpus/05_human/t2136_human.txt
+
+Score (f1_pos): 55
+Loading words (f1_pos), N=55: go, time, like, people, know, year, get, try, life, walk, feel, much, thing, take, more, other, way, keep, something, month, only, own, back, close, while, put, hard, home, move, expect, last, lose, hit, realize, same, sit, space, everyone, kind, matter, someone, real, show, understand, use, care, miss, small, talk, fall, seem, moment, parent, room, sure
+I lost my last grandma two months before this new year, and it’s been sitting heavy on me in this strange, quiet way. We weren’t super close, and she wasn’t the “favourite” grandma people always talk about. But grief doesn’t care about that. It just shows up, uninvited, and takes space you didn’t even know you had. Not only this but hearing uni classmates of mine mentioning that thue haven't been home in a while and how they miss their parents and grandparents since they're not from Bucharest but other zones of Romania..makes me feel even emptier as time goes on, while I'm trying to handle grief in my own way.😔
+
+What’s been hitting me hardest is how it creeps into the small moments: when I’m walking home, when I’m washing dishes, when I’m trying to fall asleep. It’s not the dramatic kind of sadness people expect. It’s more like this dull ache that keeps reminding me she’s not here anymore. She was just… always there. A steady background presence I never questioned. And now there’s this weird silence where she used to be, like a room in my mind that suddenly went dark.
+
+I didn’t realize how much those quiet, familiar presences matter until they’re gone. I didn’t expect to miss her voice, or the way she repeated the same stories, or even the way she’d forget things mid‑sentence. But I do. And it’s confusing, because we weren’t incredibly close, yet somehow her absence feels like a piece of my life got pulled out without warning.
+
+It’s like something shifted inside me, and I can’t shift it back. Losing her broke something in me I didn’t expect. I didn’t need her to be my favourite for her absence to feel unbearable.
+
+I don’t really know how to talk about this in real life. Everyone around me seems to have moved on, or they assume I’m fine because “we weren’t that close.” But I’m not fine. Not really. So I’m putting it here, hoping someone out there understands what it’s like to miss someone you weren’t even sure you’d miss this much.
+
+--- Loading words for this example (pos): go, time, like, people, know, year, get, try, life, walk, feel, much, thing, take, more, other, way, keep, something, month, only, own, back, close, while, put, hard, home, move, expect, last, lose, hit, realize, same, sit, space, everyone, kind, matter, someone, real, show, understand, use, care, miss, small, talk, fall, seem, moment, parent, room, sure

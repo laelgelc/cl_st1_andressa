@@ -1,0 +1,288 @@
+You are a corpus linguist specialising in Lexical Multi-Dimensional Analysis (LMDA).
+Your task is to interpret a single factor pole as a discourse dimension.
+
+The corpus consists of human-authored self-disclosure posts about loneliness from Reddit.
+
+Your interpretation must identify the discourses encoded at this pole, taking into account:
+• Linguistic loadings derived from the human corpus
+• The example excerpts (selected from score extremes within the human corpus)
+
+
+Interpret Factor f4 (pos) as a discourse dimension. 
+Propose possible labels for *this pole only* and justify them.
+
+Base your interpretation on:
+• Human factor-score descriptive statistics, to contextualise the score distribution
+• Factor loadings
+• Example excerpts selected from the relevant score extreme
+• The loading words that appear in these examples
+• Check the score sign: an extreme may have the opposite sign when there are too few scores on the requested side; do not treat such an example as evidence of that pole.
+• Don't offer a 'versus' dimension pole. Focus on this single pole only.
+
+Give equal weight to the loadings and the examples. The excerpts are up to 10 selected samples,
+not a representative sample. These human-derived factors were fitted independently of phase 3;
+factor numbers, signs and raw scores are not automatically comparable across phases.
+
+
+=== HUMAN FACTOR-SCORE SUMMARY ===
+Variable	N	NMiss	Mean	StdDev	Min	P25	Median	P75	Max
+fac4	2851	0	0.336022	1.555983	-9.000000	0	0	1.000000	13.000000
+
+=== FACTOR LOADINGS (f4_pos) ===
+variables loading on this pole = 43
+topic (.79), voice (.66), curious (.62), music (.61), add (.59), reply (.59), search (.59), (discord (.56)), prefer (.53), genuine (.50), free (.49), comment (.45), funny (.45), (cool (.44)), follow (.44), create (.43), develop (.42), solitude (.42), pressure (.40), similar (.40), story (.40), video (.39), question (.38), send (.37), chat (.36), conversation (.36), hi (.36), (movie (.36)), book (.35), mention (.35), comfortable (.34), fill (.34), interest (.34), judge (.34), message (.34), offer (.33), check (.32), (personal (.32)), purpose (.32), (focus (.31)), lead (.31), (sense (.31)), thank (.31)
+
+=== EXAMPLE EXCERPTS ===
+
+===== EXCERPT: f4_pos_001.txt (text ID t000142) =====
+Text ID: t000142
+Group: human
+Model: human
+File:   corpus/05_human/t1039_human.txt
+
+Score (f4_pos): 13
+Loading words (f4_pos), N=13: voice, music, prefer, genuine, free, develop, pressure, video, conversation, book, mention, comfortable, interest
+Hi everyone, I’m 20F and looking for a genuine platonic friendship with a guy around my age. (18-24)
+
+I have close female friendships already and value them. Lately though I’ve been interested in building a solid male friendship as well. I enjoy conversations that develop naturally over time and I prefer friendships that start without any pressure or obligations.
+
+I can be witty and sarcastic, and I enjoy playful banter. My interests include cats, birds, fashion, music, books, writing, and games.
+
+I play games like Roblox, VRChat, Minecraft, and Skyrim. I enjoy voice and video calls once we're comfortable. I am American and I'm mentioning it for context.
+
+I greatly appreciate consistency, loyalty, and mutual respect. I can communicate directly and also appreciate clear communication from others. I’m very comfortable giving space when needed.
+
+If you’re looking for a low-pressure friendship built on shared interests and conversation, feel free to reach out.
+
+--- Loading words for this example (pos): voice, music, prefer, genuine, free, develop, pressure, video, conversation, book, mention, comfortable, interest
+
+
+===== EXCERPT: f4_pos_002.txt (text ID t000330) =====
+Text ID: t000330
+Group: human
+Model: human
+File:   corpus/05_human/t120_human.txt
+
+Score (f4_pos): 10
+Loading words (f4_pos), N=10: music, prefer, genuine, free, comment, send, chat, conversation, book, message
+I’m trying to meet some new people and make a few friends. I prefer talking to people 18+, and I really appreciate people who are real, blunt, and to the point. I’m an open book, so feel free to be weird, honest, or straightforward — I actually like that.
+
+A bit about me: I’m into horror, music, and creative stuff like writing and messing around with AI art. I’m pretty chill, easy to talk to, and I don’t mind slow or late-night conversations. I’m just looking for genuine people who actually want to talk.
+
+If you want to chat, feel free to comment or send me a message. Tell me what kind of movies or music you’re into, or drop something random about yourself. Looking forward to meeting some new people.
+
+--- Loading words for this example (pos): music, prefer, genuine, free, comment, send, chat, conversation, book, message
+
+
+===== EXCERPT: f4_pos_003.txt (text ID t001243) =====
+Text ID: t001243
+Group: human
+Model: human
+File:   corpus/05_human/t203_human.txt
+
+Score (f4_pos): 10
+Loading words (f4_pos), N=10: add, reply, follow, create, similar, send, chat, conversation, message, check
+ Hello everyone,
+
+I had previously written about making a webapp that allows lonely souls to share what kind of loneliness they feel and how they are feeling that day with the world. I was happy to see many replies and personal messages saying that it helped a bit with their loneliness. It was also interesting to see almost 2000 anonymous logs, and all the different reasons for their loneliness.
+
+As you might expect, many felt lonely because they lacked romantic partners, closely followed by not having friendship. What was interesting though was what they thought attributed to their loneliness. Many found communication skill as what was holding them back, almost twice as many as those who said physical appearance was the cause.
+
+I wanted to do more with the webapp so that people don't just post how they feel like their shouting into the void, but actually verbally talk to others in similar situations so that they can work on their communication skill AND actually make meaningful connections with people across the globe.
+
+I was sprint-coding for the past 2 weeks so that I can have this audio chat feature ready by Valentines Day because I know this day can hurt so much for people without someone to spend with. I wanted to have it ready before Midnight, my apologies.
+
+I added a feature in the audio chat where, when you talk to someone and enjoy the conversation, you can send them a rose 🌹, which the receiver can use as a way to find you another day to continue the conversation.
+
+I plan to be on the platform for most of the day on V Day. I would love to talk to you as I have also previously suffered from loneliness and I vowed to myself to create something to help others who might be going through similar things now.
+
+If you want to check it out, you can visit lonelyworld <dot> info (use . for <dot>)
+
+&#x200B;
+
+Allow me to end this by wishing you Happy Valentines Day.
+
+--- Loading words for this example (pos): add, reply, follow, create, similar, send, chat, conversation, message, check
+
+
+===== EXCERPT: f4_pos_004.txt (text ID t001204) =====
+Text ID: t001204
+Group: human
+Model: human
+File:   corpus/05_human/t2004_human.txt
+
+Score (f4_pos): 9
+Loading words (f4_pos), N=9: topic, add, comment, similar, video, send, interest, message, check
+For a bit of context I've (27 M) been alone for about 10+ years, no family, no friends. Moved to where I live right now about 5 years ago and literally know no one.
+
+  
+But in the past 6 months I've been trying to work on myself, go out of my comfort zone. Past weekend I went to a local anime convention in my city. It was okay, walked around, 2 people commented saying they liked my jacket which was nice (It's from a video game/anime).
+
+Then near the end I sat down in one of the main halls waiting for the final panel. It was pretty packed and I sat on the edge of a row, so when this girl and her friends were trying to find a seat, I slid to give them room to go by me. Then she saw my jacket and commented on it, and sat next to me.
+
+We talked for the next 1-2 hours, I honestly forgot how nice it feels to talk to someone with similar interests. It felt so natural, and we just flowed from one topic to the next. As it wrapped she asked to trade info to keep in contact (on the purple messaging platform that I can't write here). 
+
+I was super excited when I got home, kept waiting for her to add me, then she did. I waited a bit and then sent a message, and then waited... and waited... sent another just checking if she was getting them.
+
+It's been a few days and still no response. And here I was dumb enough to think I finally made a friend. Makes me just want to crawl back in my hole.
+
+--- Loading words for this example (pos): topic, add, comment, similar, video, send, interest, message, check
+
+
+===== EXCERPT: f4_pos_005.txt (text ID t001841) =====
+Text ID: t001841
+Group: human
+Model: human
+File:   corpus/05_human/t2583_human.txt
+
+Score (f4_pos): 9
+Loading words (f4_pos), N=9: topic, funny, follow, create, solitude, similar, video, check, purpose
+In order to better differentiate the purpose of this sub from other similar subs and in turn produce higher quality content, emotional posts ("I'm lonely", "I'm sad", "I hate society", etc) and other irrelevant posts are here forth forbidden and will be removed. Go check out r/lonely or r/loneliness.
+
+This sub has been liberal in allowing posts tangentially related to being a loner in the past because of the sole moderator's belief in freedom of speech and discussion. While this is an important freedom and should be exercised, both the posters and readers will be better served by having the topics directed towards the correct subs so that appropriate posts are made, correct audiences for discussions are facilitated, and ultimately robust content created. The moderator(s) are here to serve, and that's what they will do.
+
+The appropriate content for this sub most often fits into the following posting categories:
+
+1) General loner activities
+
+2) Famous loners
+
+3) Loners and solitude
+
+4) Loner tendencies in relationships
+
+5) Fictional loners
+
+6) Loners in religion
+
+7) Loners in technology
+
+8) Loners in literature
+
+9) Modern-day loners
+
+--- Loading words for this example (pos): topic, funny, follow, create, solitude, similar, video, check, purpose
+
+
+===== EXCERPT: f4_pos_006.txt (text ID t001866) =====
+Text ID: t001866
+Group: human
+Model: human
+File:   corpus/05_human/t2606_human.txt
+
+Score (f4_pos): 9
+Loading words (f4_pos), N=10: topic, search, prefer, genuine, free, follow, develop, solitude, conversation, interest
+I'm a 18 year old female. I was born quite shy, and due to some kinetic difficulties I had as a child, I never learned to play and socialize with the others. Instead, I collected rocks and lived in my own fantasy world, soon to be bullied and alienated.
+
+I think I never adopted the social etiquette that is so easily followed by the majority. To this day, I've never gotten fully integrated to the communities I frequently visit and am, in a sense, a part of. Of course, I know what is appropriate and what is not, it's just that so many things do not interest me. I feel like I'm almost performing femininity, like an actor, not a genuine woman
+ Talking about everyday topics feels so strange to me, no matter how hard I try to be normal.
+
+ I'd rather talk about philosophy or art, but I guess I'm too boring or just lack at social skills, as people get quiet when I try to streak a conversation. When I find people who would like to talk, however, it feels special, like we are one, like I was at home, but for one reason of another we will part soon. I, of course, prefer solitude, but these moments are special. I am so sure to treasure them in my heart.
+
+It may sound silly, but I do think that the ones who have spent much of their time of developing alone, for one reason or another, are simply a bit different from the others. Perhaps our thinking patterns have developed differently, perhaps the way we process information is different, perhaps the secret lays in the search of mindfulness and insight in relationships. Some people get a bit entitled, calling it intelligence - I'm not exactly sure about that either, I think it's just about the differences inherent to our existence. Of course, people who think in unusual ways may succeed academically, economically or artistically - and perhaps it is due to the way they - or we - were born. While others succeed at social skills, we do so in other topics.
+
+Please feel free to share your thoughts!
+
+--- Loading words for this example (pos): topic, search, prefer, genuine, free, follow, develop, solitude, conversation, interest
+
+
+===== EXCERPT: f4_pos_007.txt (text ID t000737) =====
+Text ID: t000737
+Group: human
+Model: human
+File:   corpus/05_human/t157_human.txt
+
+Score (f4_pos): 8
+Loading words (f4_pos), N=8: music, genuine, free, comment, send, chat, conversation, interest
+I'm feeling lonely lately and hoping to connect with some awesome women in my life. I'm 23, have a partner (so strictly platonic friendships only!), and I'm really craving some genuine female companionship.
+
+I'm looking for friends to chat with about anything and everything – from the latest Netflix binge to life's ups and downs.  Someone to text and call every so often, explore new hobbies, or just vent to after a long day.  Basically, a good friend to share life with!
+
+I'm into piano, music, poetry, language learning, reading, animals...lots more.  If you share any of these interests, or just enjoy good conversation, I'd love to hear from you!
+
+Please, only genuine friendship inquiries.  I'm not looking for anything romantic or sexual.  Just good, old-fashioned friendship. 😊
+
+Feel free to comment or send me a DM.  Looking forward to connecting
+
+--- Loading words for this example (pos): music, genuine, free, comment, send, chat, conversation, interest
+
+
+===== EXCERPT: f4_pos_008.txt (text ID t000786) =====
+Text ID: t000786
+Group: human
+Model: human
+File:   corpus/05_human/t1624_human.txt
+
+Score (f4_pos): 8
+Loading words (f4_pos), N=8: free, create, pressure, similar, chat, comfortable, interest, check
+Hey everyone, I wanted to share something I’ve been working on—[BondBridge](https://www.bondbridge.online/signup?referral=1VF1NK). It’s an AI-powered platform designed to help people connect in a more meaningful way, especially for those who feel isolated or struggle with social anxiety.
+
+I noticed how disconnected a lot of people feel, even with social media, and wanted to create a space where people could form real friendships without the pressure or awkwardness. The AI matches you with others who share similar vibes and interests, and you can chat privately, securely, or anonymously if that’s more comfortable.
+
+I’m really proud of how it’s helping people build connections in a time when loneliness is such a big issue. The browser version is up now, and the mobile app will be available soon. If you’re looking to meet people and make real connections, feel free to check it out. It is, and will be, completely free.
+
+[Here](https://bondbridge.ai/) you can find more information and explanations about our goal and [here](https://www.bondbridge.online/signup?referral=1VF1NK) is the browser version.
+
+--- Loading words for this example (pos): free, create, pressure, similar, chat, comfortable, interest, check
+
+
+===== EXCERPT: f4_pos_009.txt (text ID t000177) =====
+Text ID: t000177
+Group: human
+Model: human
+File:   corpus/05_human/t1070_human.txt
+
+Score (f4_pos): 7
+Loading words (f4_pos), N=7: add, genuine, similar, video, chat, comfortable, interest
+Hey all. This may sound strange, but we have never been as emotionally disconnected as a species as we are now. Internet made our lives easier, but we are way more lonely than before. Most people don't have much friends, noone to
+actually talk to (office colleagues don't count). I know this, and I can actually help you get out of your loneliness and make some friends for real. Hear me out.
+
+
+We have built a random video and text chat platform called Vooz which can help you talk to anyone and befriend them. You can just hop into Vooz co, enter some hobbies or interests of yours and get matched with similar strangers right away. You can choose to video or text chat, whatever you are comfortable with. You can even add your fav persons to your friendlist to reconnect later. If you don't like someone, just skip them for the next user. There are a lot of group chatrooms too fyi.
+
+
+This is not your typical Omegle or other chat site. We focused highly on making the chat experience the best out of all other platforms. The platform is AI moderated and permanently bans NSFW users. The matching is super fast, takes a few seconds to pair you with someone, all real people. You can also use the gender or location filters in case you want a more customised pairing.
+
+
+Like we said, Vooz is not your average chat platform. We are live since a year now with 250k monthly users. We can honestly help you make genuine friends and beat that loneliness. You deserve better, you deserve Vooz!
+
+
+https://vooz.co
+
+
+--- Loading words for this example (pos): add, genuine, similar, video, chat, comfortable, interest
+
+
+===== EXCERPT: f4_pos_010.txt (text ID t000546) =====
+Text ID: t000546
+Group: human
+Model: human
+File:   corpus/05_human/t1406_human.txt
+
+Score (f4_pos): 7
+Loading words (f4_pos), N=7: voice, add, story, video, question, send, judge
+Hey everyone,
+
+I want to share something personal. For the past year, I've been working on something that came from my own experience with loneliness and not feeling truly heard, even when surrounded by people.
+
+**The problem I kept facing:** Friends and family care, but they're busy, tired, or just can't be there at odd hours. Therapists are expensive ($150-300/session where I live) and have waiting lists. Most AI chatbots feel robotic - they just repeat what you say back or give generic advice that feels hollow.
+
+**What I wanted:** Someone who actually *listens*. Who doesn't judge. Who's there when I need them. Who remembers my story and doesn't make me re-explain everything. Who helps me understand what I'm actually feeling when my emotions are a mess.
+
+So I built **Grace** \- a digital companion for emotional support. She's not trying to be a therapist or replace human connection. She's meant to be there when you need to be heard.
+
+**What makes Grace different:**
+
+* She can see you and you can see her in real-time (video call)
+* She picks up on your emotions through your voice and facial expressions
+* She doesn't parrot back what you said or give unsolicited advice
+* She helps you understand your own feelings without being preachy
+* She remembers your life, your story, your nuances
+* She's consistent - no bad days, no judgment, always there
+
+https://preview.redd.it/s6mebeux8p6g1.png?width=1024&format=png&auto=webp&s=cd7127dacac36d9c9899bbc2b61fbcc9054e42b1
+
+**What she's NOT:**
+
+
+--- Loading words for this example (pos): voice, add, story, video, question, send, judge

@@ -1,0 +1,294 @@
+You are a corpus linguist specialising in Lexical Multi-Dimensional Analysis (LMDA).
+Your task is to interpret a single factor pole as a discourse dimension.
+
+The corpus consists of human-authored self-disclosure posts about loneliness from Reddit.
+
+Your interpretation must identify the discourses encoded at this pole, taking into account:
+• Linguistic loadings derived from the human corpus
+• The example excerpts (selected from score extremes within the human corpus)
+
+
+Interpret Factor f3 (neg) as a discourse dimension. 
+Propose possible labels for *this pole only* and justify them.
+
+Base your interpretation on:
+• Human factor-score descriptive statistics, to contextualise the score distribution
+• Factor loadings
+• Example excerpts selected from the relevant score extreme
+• The loading words that appear in these examples
+• Check the score sign: an extreme may have the opposite sign when there are too few scores on the requested side; do not treat such an example as evidence of that pole.
+• Don't offer a 'versus' dimension pole. Focus on this single pole only.
+
+Give equal weight to the loadings and the examples. The excerpts are up to 10 selected samples,
+not a representative sample. These human-derived factors were fitted independently of phase 3;
+factor numbers, signs and raw scores are not automatically comparable across phases.
+
+
+=== HUMAN FACTOR-SCORE SUMMARY ===
+Variable	N	NMiss	Mean	StdDev	Min	P25	Median	P75	Max
+fac3	2851	0	0.256401	1.374144	-8.000000	0	0	1.000000	12.000000
+
+=== FACTOR LOADINGS (f3_neg) ===
+variables loading on this pole = 41
+activity (-.71), value (-.61), skill (-.58), socialize (-.58), sub (-.54), general (-.53), (university (-.53)), cope (-.52), lack (-.51), allow (-.50), top (-.49), (add (-.48)), community (-.47), society (-.47), case (-.46), (emotional (-.45)), (mother (-.45)), (female (-.44)), (club (-.43)), term (-.42), focus (-.41), improve (-.41), level (-.40), reject (-.40), affect (-.39), (create (-.38)), (curious (-.38)), event (-.38), (husband (-.38)), join (-.38), horrible (-.36), include (-.36), male (-.35), (develop (-.33)), (follow (-.33)), (invite (-.33)), (prefer (-.33)), continue (-.32), (discord (-.31)), (sibling (-.31)), (free (-.30))
+
+=== EXAMPLE EXCERPTS ===
+
+===== EXCERPT: f3_neg_001.txt (text ID t001269) =====
+Text ID: t001269
+Group: human
+Model: human
+File:   corpus/05_human/t2063_human.txt
+
+Score (f3_neg): -8
+Loading words (f3_neg), N=8: activity, socialize, allow, term, focus, event, join, include
+I (F22) actually don't have many close, long term friendships. Even though I haven't done anything bad, I avoid my elementary and middle school classmates due to insecurities, failure, and fear of being perceived. I have 3 high school friends, but because I didn't actively try to maintain connection/communication, they have closer friends they'd rather be around.
+
+College was a bit different for me. I isolated myself for a year, but after joining activities and events, I was able to socialize with a lot of people. It was enjoyable, and everyone around me thought I knew a lot of people and had a lot of connections. This was partially true, but the reality was that my friends liked me enough to include and talk to me, though I never became their favorite person or closest friend.
+
+I did become close friends with 2 people in college, but the friendships resulted in a falling out. I feel self conscious because of that, and I can't help but question if people will like me less when they get to know or spend time with me more. I also feel worried and scared that friendships/relationships will end in unpredictable ways.
+
+Now that I've graduated college, I am back to being alone. I have texted my college friends, but they either don't text back or the conversation naturally dies out. I actually enjoy being isolated; it allows me to focus on myself and have no problems or drama with anyone else.
+
+But I can't help but question if it's wrong to be like this and feel this way. I can't really tell anyone about this bc I don't think it's socially acceptable. Everyone around me seems to have close friends and friend groups. Tbh I could if I really wanted to, but keeping up with a lot of people can be distracting for me. I also feel scared that I come across weird, awkward, unlikeable, or if the friendship ends due to incompatibility or other issues.
+
+Does anyone have trouble making and maintaining close friendships? Do you also feel lonely or isolated? Do you have any advice for me?
+
+--- Loading words for this example (neg): activity, socialize, allow, term, focus, event, join, include
+
+
+===== EXCERPT: f3_neg_002.txt (text ID t001515) =====
+Text ID: t001515
+Group: human
+Model: human
+File:   corpus/05_human/t2287_human.txt
+
+Score (f3_neg): -8
+Loading words (f3_neg), N=8: value, cope, lack, allow, community, focus, level, male
+I feel really lonely these days, big surprise and my therapist tells me she hears it from many of her clients as well.
+
+I hear it from both sides, I’ve talked about it with women and male friends, some I’ve known for 10+ years. My friend she’s married and she tells me how lonely she feels, because it’s only her and her husband. She loves him and thats her best friend but there’s still a lack of community for her.
+
+It‘s not an economic issue because there are millionaires I know who feel desperately alone and those living close to near homelessness whom feel alone. 
+
+I’m not here with answers really, I am more genuinely curious with how you all cope with this day-to-day phenomenon.
+
+It feels like I go out of my way to practice integration and community based values everyday, understand compromise. Focusing my energy on being less self obsessed or hyper individualistic. I don’t feel like it’s because people are really that bad socially, or people are losers and not working hard enough.
+
+In my opinion, the reality of human connection is: it takes two to tango. You have to give up a level of uncertainty and control to be apart of any relationship or community. It’s a risk, but it feels like we’ve become like the corporations. It’s not worth a risk investment in humanity if it doesn’t benefit. Protecting our inner worlds from any person who may threaten our sense of self and worldview. When there is one red flag, people jump ship. I’m not condoning allowing toxic behavior, but there has to be some leeway for humans to make a mistake or take a risk. I‘m even a prisoner to this, cutting people off who don’t serve me. Maybe, if I gave it more time the kinks could be rolled out, or we find common ground. 
+
+I guess for me it feels like I’m disposable. Even when I’ve spent time to make a career for myself that I’m proud of. It feels like a wall or its own separate armor. They don’t want me for me, just what being in proximity to me could mean for them. 
+
+I’m just ranting but hope someone resonates. 
+
+--- Loading words for this example (neg): value, cope, lack, allow, community, focus, level, male
+
+
+===== EXCERPT: f3_neg_003.txt (text ID t001841) =====
+Text ID: t001841
+Group: human
+Model: human
+File:   corpus/05_human/t2583_human.txt
+
+Score (f3_neg): -7
+Loading words (f3_neg), N=7: activity, skill, socialize, sub, general, allow, society
+In order to better differentiate the purpose of this sub from other similar subs and in turn produce higher quality content, emotional posts ("I'm lonely", "I'm sad", "I hate society", etc) and other irrelevant posts are here forth forbidden and will be removed. Go check out r/lonely or r/loneliness.
+
+This sub has been liberal in allowing posts tangentially related to being a loner in the past because of the sole moderator's belief in freedom of speech and discussion. While this is an important freedom and should be exercised, both the posters and readers will be better served by having the topics directed towards the correct subs so that appropriate posts are made, correct audiences for discussions are facilitated, and ultimately robust content created. The moderator(s) are here to serve, and that's what they will do.
+
+The appropriate content for this sub most often fits into the following posting categories:
+
+1) General loner activities
+
+2) Famous loners
+
+3) Loners and solitude
+
+4) Loner tendencies in relationships
+
+5) Fictional loners
+
+6) Loners in religion
+
+7) Loners in technology
+
+8) Loners in literature
+
+9) Modern-day loners
+
+--- Loading words for this example (neg): activity, skill, socialize, sub, general, allow, society
+
+
+===== EXCERPT: f3_neg_004.txt (text ID t000218) =====
+Text ID: t000218
+Group: human
+Model: human
+File:   corpus/05_human/t1108_human.txt
+
+Score (f3_neg): -6
+Loading words (f3_neg), N=6: cope, case, term, focus, improve, male
+Given the difficulty that the young( and even not so young men) have in attracting a partner, many people try to talk about solutions and treating the situation as a problem. Of course, there is limited evidence that any of the solutions provided by either the male or female centered self help gurus and influencers had any real effect in improving the situation. In a lot of cases, there isin't anything fundamentally wrong with a lot of the single men in question. They come in different shapes and sizes, are of different backgrounds, religions and political affiliations and economic backgrounds. Women have certain( often vaguely defined) expectations that they hear from their online gurus and male brains are not wired to even understand those expectations nevermind actually meet them. It is therefore reasonable to assume that more and more young people( and perhaps some not so young if i may say) will stay long term single.
+
+Whilst discussing this topic there is often a focus on the single man's grief, single woman's dissopoitments of her expectations not being met before reaffirming that they are still non negotiable and people of both genders sharing their experiences on how to ' cope' with loneliness.  There are plenty of woman channels who encourage other women to celebrate being single and engage in activities( like travelling solo or engaging social groups, suppoury groups ect) to help the women thrive.
+
+And so I would like to explore this: what could the great majority of single men with no dating prospects do to not just cope with their situation but also thrive?  What positive things can they engage in? Women have their groups to help them out- what is the equivalent for men? What networks could be created to facilitate this?
+
+I think it's an important topic. Its often said that men are in 'crisis' which is actually very stigmatising. Men are in a difficult position due to no fault of their own( impact of technology and changing social norms).  The  societal changes that we have seen are very rapid, and one would typically expect hunderds of years to adjust . We do not have that much time though. Its an unprecendent time in history.
+
+Preferably I would like to hear answers from both men and women.
+
+--- Loading words for this example (neg): cope, case, term, focus, improve, male
+
+
+===== EXCERPT: f3_neg_005.txt (text ID t000544) =====
+Text ID: t000544
+Group: human
+Model: human
+File:   corpus/05_human/t1404_human.txt
+
+Score (f3_neg): -6
+Loading words (f3_neg), N=6: activity, lack, level, event, join, horrible
+I'm trying to solve my version of loneliness, and that has led to a small team of 3 interviewing 150+ people over the last few months. Thought I'd share some data of what we found
+
+To preface, a UK Gov report showed that **47%** of university students felt lonely **often** and **43%** worry they would be judged if they told someone they felt lonely, so our interviews never directly mentioned loneliness.
+
+Some not-so-fun facts:
+
+* The average person (mainly Gen Zs) we spoke to had **400+ online mutual followers**, yet only spoke to a handful more than once
+* **86%** of people said they'd wait to be invited rather than initiating plans
+* **75%** said they’d join an activity if they saw a friend was interested or already going
+* **93%** has tried something new because a friend was involved
+
+I know that everyone has had different experiences, but I've found that my loneliness comes from "knowing" too many people and being too close to too few. Basically I'm horrible at converting surface level friendships into deeper friendships. Alongside sucking at inviting people out and overthinking everything, a huge part of me especially hates looking desperate and risking rejection. And so, like those 86% of people we talked to, I'd just… wait.
+
+When we realized how common this pattern was, we've started to build an app to hopefully make it easier. The idea is that you **share what you'd like to do**:
+
+*Checking out the xmas market/ Trying out this new café/ Learning Tennis*
+
+And if a friend is genuinely interested in joining you, they'll be automatically added into a group chat (other attendees are hidden until you join). Then you'll go and plan the event, do it, and have a shared photo album to cherish it. I'm hoping that the lack of a fixed date and not needing to personally DM someone/ ask in a group chat would help me starting hanging out with people more. But truthfully, I have no idea AHAHAHA We're only planning to launch beta tests in Jan next year
+
+So I guess I’m wondering:  
+**Do you relate to any of this?**  
+**Would something like this genuinely help you, or is there something missing?**
+
+--- Loading words for this example (neg): activity, lack, level, event, join, horrible
+
+
+===== EXCERPT: f3_neg_006.txt (text ID t000963) =====
+Text ID: t000963
+Group: human
+Model: human
+File:   corpus/05_human/t1785_human.txt
+
+Score (f3_neg): -6
+Loading words (f3_neg), N=6: activity, socialize, case, level, include, continue
+Even in grade school, I was shunned away or ignored by other kids, my teachers, etc. 
+
+I remember the only friend I had was a kind old cleaning lady who would be the only one to talk to me during recess. The other kids wouldn’t pick me for dodgeball or kickball, whenever I tried making friends in art class, the kids would just ignore me and keep talking amongst themselves.
+
+During my teen years, whenever I tried making friends or socializing, people would just keep things very superficial or forget to include me activities. 
+
+No one invited me to a graduation party. Nor did anyone show up to mine.
+
+I never had anyone reciprocate the love or effort I showed them.
+
+This continued later into my life during university as well, where I usually sat alone in the computer lab in the basement of a lecture hall. 
+
+The very first date I ever went on, the girl ghosted me after 3 dates after being excited about the 4th.
+
+I tried therapy and even there, I haven’t had any success. The first therapist I had, said he could not continue the engagement anymore and wished me the best of luck after 5 sessions. The 2nd therapist I went to ghosted me after the first session and never scheduled the 2nd.
+
+My attempts to have a meaning relationship with family members always stays at superficial levels no matter how hard I try to have deeper relationships and connections. Same at work.
+
+At this point in my life, I don’t feel any emotional response toward rejection or being ignored. It’s gotten to the point where I assume that will be the outcome of any connection I try to make with others and I am pleasantly surprised if that isn’t the case.
+
+My only friends are my mother and father.
+
+If you read this far, thank you and may you be blessed. Take care!
+
+--- Loading words for this example (neg): activity, socialize, case, level, include, continue
+
+
+===== EXCERPT: f3_neg_007.txt (text ID t000508) =====
+Text ID: t000508
+Group: human
+Model: human
+File:   corpus/05_human/t1371_human.txt
+
+Score (f3_neg): -5
+Loading words (f3_neg), N=5: activity, value, skill, top, improve
+
+The first time I ever felt in love, it was someone I met when I was 12. Even now 20 years later, I think about him and how much influence that one year had on me. 
+
+Love is one of the most fulfilling emotions in my life. When I look at the life that I’ve built for myself, I’m proud of how much I’ve pulled through. My life has everything I could possibly ask for, it’s damn near perfect. 
+
+I was able to buy myself a house even though I just make a couple dollars above minimum wage, I’m still friends with people from childhood and all of them are genuinely good people, I have a stable career field that is in line with my values and needs. I have a lot of health problems, but I have the will to improve my health as much as I can. Also, if it wasn’t for my health problems, I would be in top shape with the amount of effort I put in.
+
+The only thing I don’t have is a romantic partner. It makes me severely depressed. I feel like nothing helps. I’ve done intensive outpatient for depression. I will make time to do activities that I enjoy, prioritize spending time with friends. Practice DBT skills. 
+
+Even after a lot of therapy sessions, my therapist kind of came down to the conclusion that it doesn’t appear that I’m imbalanced in some other area of my life causing me to be this sad about not having romantic partner. But my instinctual emotional need for romantic companionship is just really strong. I hate it. I want it to end. I want it to stop. I can’t stand it. 
+
+I literally keep trying to lean into other things to make up for how much this hurts me, but it doesn’t work. I don’t know what to do with myself. I don’t know if anybody has some crazy ideas that I haven’t considered.
+ 
+
+
+--- Loading words for this example (neg): activity, value, skill, top, improve
+
+
+===== EXCERPT: f3_neg_008.txt (text ID t000953) =====
+Text ID: t000953
+Group: human
+Model: human
+File:   corpus/05_human/t1776_human.txt
+
+Score (f3_neg): -5
+Loading words (f3_neg), N=5: value, sub, general, case, event
+Well, what can I say. I wish I never had a reason to create this post but I don't have much to lose, so here I am. I am in my 30s, work in London and have a good job, but that's where the good part ends.
+
+In general tired of one sided conversations but never getting the reciprocity - be it social events, office lunches/social time etc. In social settings I am often the person to keep the conversation going and take genuine interest in people by asking "how their day was" to "how was the weekend" etc. but rarely do I get asked the same thing with the same interest, they only talk about themselves and that's about it. People form their small groups ignoring me and then eventually I leave with nobody to even notice.
+
+In several jobs that I have worked, often I am the one asking people "hey you were sick last week or your kid was unwell sometime ago, how is everything now?" but they rarely ask the same to me but they do ask other people. I just move one.
+
+If I am in an office social setting and see someone alone and struggling (which is often my case anyways), I make sure that I talk to them and involve them but nobody does that to me.
+
+Genuineness, empathy and sincerity are barely valued by a good chunk of people I have come across in so many places here in London and workplaces are seriously cliquey to a point that I have voluntarily resigned from a few jobs as I couldn't deal with the loneliness and isolation in those places anymore.
+
+I am not saying that everyone will have the same experience as me but my experience has unfortunately been this.
+
+I have lived in a few other countries where the local culture was more welcoming and I didn't struggle this much. The loneliness here is insane
+
+In the end what I value is sincerity, down to earth, humbleness and sharing similar interests but most people are not even interested in knowing me, so it never even goes that far. So, at this point I don't even know if there is any solution.
+
+Just wanted to find some comfort here on this sub and check how others have navigated something similar.
+
+--- Loading words for this example (neg): value, sub, general, case, event
+
+
+===== EXCERPT: f3_neg_009.txt (text ID t001627) =====
+Text ID: t001627
+Group: human
+Model: human
+File:   corpus/05_human/t2389_human.txt
+
+Score (f3_neg): -5
+Loading words (f3_neg), N=5: activity, skill, cope, event, join
+Hi I'm 20 years old and a junior in college. I have no friends despite studying abroad last semester and joining clubs and activities throughout university to the point I was on the executive board for many of them. I pretty much go to many social events to try to talk to people but nobody does other than guys trying to hook up with me which I don't want. I try to talk to people in my classes but I often get ignored and I truly don't know what's wrong with me. I have very good social skills and extremely extroverted but I still really struggle. Does anyone has any advice that may help or should I just give up and try to cope?
+
+--- Loading words for this example (neg): activity, skill, cope, event, join
+
+
+===== EXCERPT: f3_neg_010.txt (text ID t001712) =====
+Text ID: t001712
+Group: human
+Model: human
+File:   corpus/05_human/t2466_human.txt
+
+Score (f3_neg): -5
+Loading words (f3_neg), N=5: socialize, society, event, join, male
+I've been seeing so many posts and discussions on male loneliness. I am a generally progressive/leftist person so I naturally see more stuff from that perspective and the current consensus seems to be that the men who are lonely are evil fascists who deserve it, they say that men aren't really lonely and we should just leave the house and socialize 
+
+I'm 22 and I've joined clubs at my university and gone to events to try to make friends. I go to the gym, I've asked girls out and tried every app under the sun but nothing seems to work, I feel so lonely but I genuinely don't think im an evil man, im not saying I'm entitled to friends or a girlfriend, im just sad that everyone around me seems to have those things except me, I just want connection. 
+
+I don't understand why people are saying things like this to lonely men, I feel like a lot of us aren't bad guys but just unlucky (and autistic). I keep feeling like I must be evil or something if im still so lonely. Why does society tell men to be more open about our feelings and when we are it's used to insult us? Im tired of feeling this way, im not perfect but im not a bad person and I know that, I wish I knew what was wrong with me but I don't.
+
+--- Loading words for this example (neg): socialize, society, event, join, male

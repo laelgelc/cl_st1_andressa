@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-send_interpretation_prompts_gpt.py
+generate_interpretation_gpt.py
 
 Reads files from interpretation/input (e.g., f1_pos.txt),
 sends the ENTIRE file text as a single user prompt to GPT,
@@ -11,10 +11,10 @@ Usage:
     export OPENAI_API_KEY="<YOUR_API_KEY>"
 
     # 2) Submit all interpretation prompts (one .txt file per factor pole):
-    python send_interpretation_prompts_gpt.py \
+    python generate_interpretation_gpt.py \
         --input interpretation/input \
         --output interpretation/output \
-        --model gpt-5.1 \
+        --model gpt-6.2-sol \
         --workers 4 \
         --max-output-tokens 9000 \
         --skip-existing \
@@ -59,7 +59,7 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--input", "-i", required=True, help="Directory containing prompt files.")
     parser.add_argument("--output", "-o", required=True, help="Directory for GPT responses.")
-    parser.add_argument("--model", "-m", default="gpt-5.1", help="Model to use (default: gpt-5.1).")
+    parser.add_argument("--model", "-m", default="gpt-6.2-sol", help="Model to use (default: gpt-6.2-sol).")
     parser.add_argument("--max-output-tokens", "-t", type=int, default=9000, help="Maximum output tokens.")
     parser.add_argument("--workers", type=int, default=4, help="Number of parallel workers.")
     parser.add_argument(
@@ -104,7 +104,6 @@ def call_api(*, client: OpenAI, model: str, full_prompt: str, max_output_tokens:
             {"role": "user", "content": full_prompt},
         ],
         max_output_tokens=max_output_tokens,
-        temperature=0.0,
     )
 
     out = response.output_text
