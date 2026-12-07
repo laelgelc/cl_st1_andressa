@@ -211,7 +211,5 @@ __marimo__/
 #data/**
 !data/**/.gitkeep
 !env
-!cl_st1_ph2_andressa/env
-!cl_st1_ph2_andressa/**/*.log
 !cl_st1_ph3_andressa/env
 !cl_st1_ph3_andressa/**/*.log
